@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | Zentro Nex</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <main class="login-container">
+    <section class="login-card">
+      <h1>ZENTRO NEX</h1>
+      <p>Admin Control Panel</p>
+
+      <form id="adminLoginForm">
+        <label for="email">Admin Email</label>
+        <input id="email" type="email"
+          placeholder="Enter admin email" required>
+
+        <label for="password">Password</label>
+        <input id="password" type="password"
+          placeholder="Enter password" required>
+
+        <button type="submit" id="loginButton">
+          Admin Login
+        </button>
+
+        <p id="loginMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="js/admin-auth.js"></script>
+</body>
+</html>

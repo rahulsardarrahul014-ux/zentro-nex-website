@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Profile | Zentro Nex</title>
+
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .profile-container {
+      max-width: 900px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    .profile-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 5px 20px rgba(11,31,58,0.07);
+      margin-top: 25px;
+    }
+
+    .profile-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile-avatar {
+      width: 90px;
+      height: 90px;
+      background: #0b1f3a;
+      color: #ffc857;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 36px;
+      font-weight: bold;
+      margin: 0 auto 15px;
+    }
+
+    .profile-heading h2 {
+      margin-bottom: 8px;
+    }
+
+    .profile-badge {
+      display: inline-block;
+      background: #e8f1ff;
+      color: #1769ff;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .profile-details {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .profile-item {
+      background: #f3f6fb;
+      padding: 18px;
+      border-radius: 9px;
+      overflow-wrap: anywhere;
+    }
+
+    .profile-item label {
+      margin: 0 0 9px;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .profile-item p {
+      font-weight: bold;
+      line-height: 1.5;
+    }
+
+    .profile-actions {
+      display: flex;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .profile-actions a,
+    .profile-actions button {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px;
+      border-radius: 7px;
+      font-weight: bold;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .profile-actions a {
+      background: #0b1f3a;
+      color: white;
+    }
+
+    .profile-actions button {
+      background: #1769ff;
+    }
+
+    #profileMessage {
+      margin-top: 20px;
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    @media(max-width:600px) {
+      .profile-details {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-actions {
+        flex-direction: column;
+      }
+
+      .profile-card {
+        padding: 20px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header class="admin-header">
+
+    <h2>ZENTRO NEX <span>ADMIN</span></h2>
+
+    <button id="logoutButton" type="button">
+      Logout
+    </button>
+
+  </header>
+
+  <main class="profile-container">
+
+    <section class="welcome-section">
+
+      <h1>Admin Profile</h1>
+
+      <p>Administrator Account Information</p>
+
+    </section>
+
+    <section class="profile-card">
+
+      <div class="profile-heading">
+
+        <div class="profile-avatar" id="profileAvatar">
+          A
+        </div>
+
+        <h2 id="profileName">Loading Admin...</h2>
+
+        <span class="profile-badge">
+          Super Administrator
+        </span>
+
+      </div>
+
+      <div class="profile-details">
+
+        <div class="profile-item">
+          <label>Admin Name</label>
+          <p id="adminName">Loading...</p>
+        </div>
+
+        <div class="profile-item">
+          <label>Email Address</label>
+          <p id="adminEmail">Loading...</p>
+        </div>
+
+        <div class="profile-item">
+          <label>Admin UID</label>
+          <p id="adminUID">Loading...</p>
+        </div>
+
+        <div class="profile-item">
+          <label>Email Verification</label>
+          <p id="emailVerification">Checking...</p>
+        </div>
+
+        <div class="profile-item">
+          <label>Account Created</label>
+          <p id="accountCreated">Loading...</p>
+        </div>
+
+        <div class="profile-item">
+          <label>Last Login</label>
+          <p id="lastLogin">Loading...</p>
+        </div>
+
+      </div>
+
+      <p id="profileMessage" role="status" aria-live="polite">
+        Verifying administrator access...
+      </p>
+
+      <div class="profile-actions">
+
+        <a href="dashboard.html">
+          ← Back to Dashboard
+        </a>
+
+        <button id="profileLogoutButton" type="button">
+          Logout
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiries Management | Zentro Nex</title>
+
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h2>ZENTRO NEX <span>ADMIN</span></h2>
+    <button id="logoutButton" type="button">Logout</button>
+  </header>
+
+  <main class="dashboard-container">
+
+    <section class="welcome-section">
+      <h1>Enquiries & Messages</h1>
+      <p>Manage customer enquiries received by Zentro Nex.</p>
+      <p id="adminEmail">Verifying Admin...</p>
+    </section>
+
+    <section class="message-toolbar">
+      <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+      <button type="button" id="refreshButton">Refresh Enquiries</button>
+    </section>
+
+    <section class="stat-card enquiry-summary">
+      <h3>Total Enquiries Loaded</h3>
+      <p id="enquiryCount">--</p>
+    </section>
+
+    <p id="messageStatus" role="status" aria-live="polite">
+      Verifying admin access...
+    </p>
+
+    <section class="enquiry-table-section">
+      <div class="table-wrapper">
+        <table class="enquiry-table">
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Contact</th>
+              <th>Service</th>
+              <th>Message</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody id="enquiryTableBody">
+            <tr>
+              <td colspan="6">Loading enquiries...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/messages.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>User Management | Zentro Nex</title>
+
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    .users-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    .users-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 25px 0;
+    }
+
+    .users-toolbar button {
+      width: auto;
+      margin: 0;
+      padding: 12px 20px;
+    }
+
+    .users-search {
+      width: 100%;
+      max-width: 400px;
+      padding: 13px;
+      border: 1px solid #ccd5e2;
+      border-radius: 7px;
+      font-size: 15px;
+    }
+
+    .users-summary {
+      max-width: 260px;
+      margin-bottom: 25px;
+    }
+
+    .users-table-section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(11,31,58,0.07);
+    }
+
+    .users-table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .users-table {
+      width: 100%;
+      min-width: 850px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .users-table th,
+    .users-table td {
+      padding: 14px;
+      border-bottom: 1px solid #e5eaf2;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+
+    .users-table th {
+      background: #0b1f3a;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .users-table td {
+      color: #334155;
+      line-height: 1.5;
+    }
+
+    .users-table tbody tr:hover {
+      background: #f3f6fb;
+    }
+
+    #usersStatus {
+      margin: 18px 0;
+      overflow-wrap: anywhere;
+    }
+
+    @media(max-width:600px) {
+      .users-toolbar {
+        align-items: stretch;
+      }
+
+      .users-toolbar button,
+      .users-search {
+        width: 100%;
+        max-width: none;
+      }
+
+      .users-table-section {
+        padding: 12px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header class="admin-header">
+
+    <h2>ZENTRO NEX <span>ADMIN</span></h2>
+
+    <button id="logoutButton" type="button">
+      Logout
+    </button>
+
+  </header>
+
+  <main class="users-container">
+
+    <section class="welcome-section">
+
+      <h1>User Management</h1>
+
+      <p>Manage registered Zentro Nex users.</p>
+
+      <p id="adminEmail">Verifying Admin...</p>
+
+    </section>
+
+    <section class="users-toolbar">
+
+      <a href="dashboard.html" class="back-link">
+        ← Back to Dashboard
+      </a>
+
+      <button type="button" id="refreshUsersButton">
+        Refresh Users
+      </button>
+
+    </section>
+
+    <section class="stat-card users-summary">
+
+      <h3>Total Registered Users</h3>
+
+      <p id="totalUsersCount">--</p>
+
+    </section>
+
+    <section class="users-toolbar">
+
+      <input
+        type="search"
+        id="userSearch"
+        class="users-search"
+        placeholder="Search by name, email or phone..."
+        aria-label="Search registered users"
+      >
+
+    </section>
+
+    <p id="usersStatus" role="status" aria-live="polite">
+      Verifying admin access...
+    </p>
+
+    <section class="users-table-section">
+
+      <div class="users-table-wrapper">
+
+        <table class="users-table">
+
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Service</th>
+              <th>Role</th>
+              <th>Registration Date</th>
+            </tr>
+          </thead>
+
+          <tbody id="usersTableBody">
+
+            <tr>
+              <td colspan="7">
+                Loading registered users...
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="js/users.js"></script>
+
+</body>
+</html>

@@ -1,9 +1,9 @@
-
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1F3A">
   <title>Login | Zentro Nex</title>
   <link rel="stylesheet" href="css/auth.css">
 </head>
@@ -29,6 +29,17 @@
 
         <p id="loginMessage" role="status"></p>
       </form>
+
+      <div class="auth-divider">
+        <span>OR</span>
+      </div>
+
+      <button type="button" id="googleLoginButton" class="google-btn">
+        <span class="google-icon">G</span>
+        Continue with Google
+      </button>
+
+      <p id="googleMessage" class="google-message" role="status"></p>
 
       <p class="auth-link">
         <a href="forgot-password.html">Forgot Password?</a>

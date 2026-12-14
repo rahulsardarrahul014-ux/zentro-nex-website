@@ -1,12 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Create Account | Zentro Nex</title>
   <link rel="stylesheet" href="css/auth.css">
 </head>
+
 <body>
 
   <main class="auth-container">
@@ -16,25 +17,19 @@
 
       <form id="registerForm">
         <label for="name">Full Name</label>
-        <input id="name" type="text" placeholder="Enter your name"
-          minlength="2" maxlength="100" required>
+        <input id="name" type="text" placeholder="Enter your name" minlength="2" maxlength="100" required>
 
         <label for="email">Email Address</label>
-        <input id="email" type="email" placeholder="Enter email"
-          maxlength="254" required>
+        <input id="email" type="email" placeholder="Enter email" maxlength="254" required>
 
         <label for="phone">Mobile Number</label>
-        <input id="phone" type="tel" placeholder="Enter mobile number"
-          maxlength="20">
+        <input id="phone" type="tel" placeholder="Enter mobile number" minlength="10" maxlength="15" autocomplete="tel">
 
         <label for="password">Password</label>
-        <input id="password" type="password"
-          placeholder="Minimum 8 characters"
-          minlength="8" required>
+        <input id="password" type="password" placeholder="Minimum 8 characters" minlength="8" required>
 
         <label for="confirmPassword">Confirm Password</label>
-        <input id="confirmPassword" type="password"
-          placeholder="Confirm password" minlength="8" required>
+        <input id="confirmPassword" type="password" placeholder="Confirm password" minlength="8" autocomplete="new-password"required>
 
         <button type="submit" id="registerButton">
           Create Account
@@ -52,4 +47,5 @@
 
   <script type="module" src="js/register.js"></script>
 </body>
+
 </html>

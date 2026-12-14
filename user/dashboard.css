@@ -1,0 +1,263 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #172554;
+}
+
+.topbar {
+  min-height: 70px;
+  padding: 15px 6%;
+  background: #0B1F3A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #FFC857;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  border: 1px solid #FFC857;
+  border-radius: 7px;
+  color: #FFC857;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.logout-btn:hover {
+  background: #FFC857;
+  color: #0B1F3A;
+}
+
+.dashboard {
+  width: min(1100px, 90%);
+  margin: 35px auto;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #0B1F3A, #1769FF);
+  color: white;
+  border-radius: 16px;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eyebrow {
+  color: #FFC857;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.welcome h1 {
+  font-size: clamp(25px, 4vw, 36px);
+  margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.welcome-badge {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #FFC857;
+  color: #0B1F3A;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.status-message {
+  margin: 20px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  background: #e0edff;
+  color: #174b91;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.status-message.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-message.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(15, 35, 65, 0.06);
+  min-width: 0;
+}
+
+.card h2 {
+  font-size: 19px;
+  margin-bottom: 20px;
+  color: #0B1F3A;
+}
+
+.profile-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #1769FF;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+.muted {
+  color: #64748b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.detail-row span {
+  color: #64748b;
+}
+
+.detail-row strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.icon-box {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #eaf1ff;
+  color: #1769FF;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.card-description {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.card-link {
+  display: inline-block;
+  color: #1769FF;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.coming-soon {
+  display: inline-block;
+  background: #fff3d6;
+  color: #946200;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  padding: 35px 10px 15px;
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    width: 92%;
+    margin: 22px auto;
+  }
+
+  .welcome {
+    padding: 25px 20px;
+  }
+
+  .welcome-badge {
+    width: 55px;
+    height: 55px;
+    font-size: 19px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  .welcome-badge {
+    display: none;
+  }
+
+  .detail-row {
+    font-size: 13px;
+  }
+}

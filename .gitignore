@@ -67,3 +67,22 @@ node_modules/
 
 # dataconnect generated files
 .dataconnect
+
+# =================================
+# ZENTRO NEX LOCAL BACKUP FILES
+# =================================
+
+*.backup
+*.backup2
+*.bak
+*.old
+*.before-*
+*-backup
+*-backup.*
+
+# Local audit folders
+audit-backup/
+backup-services-integration-*/
+
+# Temporary files
+tatus

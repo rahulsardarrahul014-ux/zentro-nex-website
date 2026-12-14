@@ -1,15 +1,19 @@
-
-import { auth } from "./firebase.js";
+﻿import { auth } from "./firebase.js";
 
 import {
   signInWithEmailAndPassword,
   reload,
-  signOut
+  signOut,
+  GoogleAuthProvider,
+  signInWithPopup
 } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js";
 
 const form = document.getElementById("loginForm");
 const message = document.getElementById("loginMessage");
 const button = document.getElementById("loginButton");
+
+const googleButton = document.getElementById("googleLoginButton");
+const googleMessage = document.getElementById("googleMessage");
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
@@ -34,7 +38,6 @@ form.addEventListener("submit", async (event) => {
 
     if (!user.emailVerified) {
       await signOut(auth);
-
       message.textContent =
         "Please verify your email before logging in.";
       return;
@@ -69,3 +72,49 @@ form.addEventListener("submit", async (event) => {
   }
 });
 
+// Google Login
+googleButton.addEventListener("click", async () => {
+  googleButton.disabled = true;
+  googleButton.textContent = "Connecting to Google...";
+  googleMessage.textContent = "";
+
+  try {
+    const provider = new GoogleAuthProvider();
+
+    provider.setCustomParameters({
+      prompt: "select_account"
+    });
+
+    await signInWithPopup(auth, provider);
+
+    window.location.href = "user/dashboard.html";
+
+  } catch (error) {
+    console.error("Google Login Error:", error);
+
+    const errors = {
+      "auth/popup-closed-by-user":
+        "Google login was cancelled.",
+
+      "auth/popup-blocked":
+        "Popup blocked. Please allow popups for this website.",
+
+      "auth/unauthorized-domain":
+        "This website domain is not authorized in Firebase.",
+
+      "auth/account-exists-with-different-credential":
+        "An account already exists with another login method.",
+
+      "auth/network-request-failed":
+        "Check your internet connection."
+    };
+
+    googleMessage.textContent =
+      errors[error.code] || "Google login failed. Please try again.";
+
+  } finally {
+    googleButton.disabled = false;
+    googleButton.innerHTML =
+      '<span class="google-icon">G</span> Continue with Google';
+  }
+});

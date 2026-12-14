@@ -1,0 +1,87 @@
+﻿@media (max-width: 900px) {
+  .stats-grid,
+  .module-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .stats-grid,
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container {
+    padding: 22px 15px;
+  }
+
+  .admin-header {
+    padding: 15px;
+  }
+}
+
+/* ADMIN PANEL RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar #logoutButton {
+    margin-top: 20px;
+  }
+
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .sidebar-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .admin-section {
+    margin: 0 15px;
+    padding: 15px;
+  }
+
+  .section-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .section-header button {
+    width: 100%;
+  }
+
+  .admin-footer {
+    padding: 20px 10px;
+  }
+
+}

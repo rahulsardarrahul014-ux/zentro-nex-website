@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Services | Zentro Nex Admin</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+<div class="admin-container">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>ZENTRO NEX</h2>
+      <p>Admin Panel</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="users.html">Manage Users</a>
+      <a href="services.html" class="active">Manage Services</a>
+      <a href="messages.html">Messages</a>
+      <a href="profile.html">Admin Profile</a>
+    </nav>
+
+    <button id="logoutButton" type="button">Logout</button>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="admin-header">
+      <div>
+        <h1>Manage Services</h1>
+        <p>Manage Zentro Nex services from one place.</p>
+      </div>
+      <div class="admin-account">
+        <span id="adminEmail">Loading Admin...</span>
+      </div>
+    </header>
+
+    <section class="stats-container">
+      <div class="stat-card">
+        <h3>Total Services</h3>
+        <p id="totalServicesCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Active Services</h3>
+        <p id="activeServicesCount">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Inactive Services</h3>
+        <p id="inactiveServicesCount">0</p>
+      </div>
+    </section>
+
+    <section class="admin-section">
+
+      <div class="section-header">
+        <div>
+          <h2>All Services</h2>
+          <p>View and manage available services.</p>
+        </div>
+
+        <div class="service-toolbar">
+          <button id="addServiceButton" type="button">+ Add New Service</button>
+          <button id="refreshServicesButton" type="button">Refresh</button>
+        </div>
+      </div>
+
+      <!-- SERVICE FORM -->
+      <form id="serviceForm" class="service-form" hidden>
+
+        <h2 id="serviceFormHeading">Add New Service</h2>
+
+        <input type="hidden" id="serviceId">
+
+        <label for="serviceName">Service Name (English)</label>
+        <input type="text" id="serviceName" maxlength="100" required>
+
+        <label for="serviceNameHi">Service Name (Hindi)</label>
+        <input type="text" id="serviceNameHi" maxlength="100" required>
+
+        <label for="serviceNameOr">Service Name (Odia)</label>
+        <input type="text" id="serviceNameOr" maxlength="100" required>
+
+        <label for="serviceDescription">Description (English)</label>
+        <textarea id="serviceDescription" maxlength="2000" rows="3" required></textarea>
+
+        <label for="serviceDescriptionHi">Description (Hindi)</label>
+        <textarea id="serviceDescriptionHi" maxlength="2000" rows="3" required></textarea>
+
+        <label for="serviceDescriptionOr">Description (Odia)</label>
+        <textarea id="serviceDescriptionOr" maxlength="2000" rows="3" required></textarea>
+
+        <label for="serviceIcon">Service Icon (Emoji)</label>
+        <input type="text" id="serviceIcon" maxlength="20" placeholder="🌐" required>
+
+        <label for="serviceStatus">Service Status</label>
+        <select id="serviceStatus" required>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+
+        <div class="service-form-actions">
+          <button type="submit" id="saveServiceButton">Save Service</button>
+          <button type="button" id="cancelServiceButton">Cancel</button>
+        </div>
+
+      </form>
+
+      <div class="search-container">
+        <input
+          type="search"
+          id="serviceSearch"
+          placeholder="Search services..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div id="servicesStatus" role="status" aria-live="polite">
+        Loading services...
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Service Name</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Status</th>
+              <th>Created Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="servicesTableBody">
+            <tr>
+              <td colspan="7">Loading services...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <footer class="admin-footer">
+      <p>© 2026 Zentro Nex. All Rights Reserved.</p>
+    </footer>
+
+  </main>
+</div>
+
+<script type="module" src="js/services.js"></script>
+</body>
+</html>

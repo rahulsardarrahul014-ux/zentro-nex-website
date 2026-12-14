@@ -3,6 +3,7 @@ const { onRequest } = require("firebase-functions/v2/https");
 const { setGlobalOptions } = require("firebase-functions");
 const { initializeApp } = require("firebase-admin/app");
 const { getFirestore, FieldValue } = require("firebase-admin/firestore");
+const { getAuth } = require("firebase-admin/auth");
 const logger = require("firebase-functions/logger");
 
 initializeApp();
@@ -98,3 +99,90 @@ exports.submitEnquiry = onRequest(
     }
   }
 );
+
+
+// =====================================
+// ZENTRO NEX ADMIN AUTHORIZATION
+// =====================================
+
+async function verifyAdmin(req) {
+  const authorization = req.headers.authorization || "";
+
+  if (!authorization.startsWith("Bearer ")) {
+    throw new Error("UNAUTHORIZED");
+  }
+
+  const idToken = authorization.substring(7);
+
+  const decoded = await getAuth().verifyIdToken(idToken);
+
+  if (
+    decoded.admin !== true ||
+    decoded.email?.toLowerCase() !== "sabitasardar2234@gmail.com"
+  ) {
+    throw new Error("FORBIDDEN");
+  }
+
+  return decoded;
+}
+
+// =====================================
+// ADMIN ENQUIRIES API
+// =====================================
+
+exports.adminListEnquiries = onRequest(
+  {
+    cors: [
+      "https://rahulsardarrahul014-ux.github.io",
+      "http://localhost:5500"
+    ]
+  },
+  async (req, res) => {
+
+    if (req.method !== "GET") {
+      return res.status(405).json({
+        success: false,
+        message: "Method not allowed"
+      });
+    }
+
+    try {
+      await verifyAdmin(req);
+
+      const snapshot = await db
+        .collection("enquiries")
+        .orderBy("createdAt", "desc")
+        .limit(50)
+        .get();
+
+      const enquiries = snapshot.docs.map(doc => ({
+        id: doc.id,
+        ...doc.data()
+      }));
+
+      return res.status(200).json({
+        success: true,
+        total: enquiries.length,
+        enquiries
+      });
+
+    } catch (error) {
+      logger.error("Admin enquiries error:", error);
+
+      const status =
+        error.message === "UNAUTHORIZED" ? 401 :
+        error.message === "FORBIDDEN" ? 403 : 500;
+
+      return res.status(status).json({
+        success: false,
+        message:
+          status === 401 ? "Authentication required" :
+          status === 403 ? "Admin access denied" :
+          "Unable to load enquiries"
+      });
+    }
+  }
+);
+
+
+// =====================================

@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1F3A">
+  <title>User Dashboard | Zentro Nex</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="../index.html" class="brand">ZENTRO <span>NEX</span></a>
+    <button id="logoutButton" class="logout-btn">Logout</button>
+  </header>
+
+  <main class="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">CUSTOMER PORTAL</p>
+        <h1>Welcome, <span id="userName">User</span>!</h1>
+        <p>Manage your Zentro Nex account from one place.</p>
+      </div>
+      <div class="welcome-badge">ZN</div>
+    </section>
+
+    <div id="statusMessage" class="status-message" role="status">
+      Loading your account...
+    </div>
+
+    <section class="grid">
+      <article class="card profile-card">
+        <h2>My Profile</h2>
+        <div class="profile-avatar" id="profileInitial">U</div>
+        <p class="profile-name" id="profileName">Loading...</p>
+        <p class="muted" id="profileEmail">Loading...</p>
+        <div class="detail-row">
+          <span>Phone</span>
+          <strong id="profilePhone">Not added</strong>
+        </div>
+        <div class="detail-row">
+          <span>Email status</span>
+          <strong id="emailStatus">Checking...</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>My Enquiries</h2>
+        <div class="icon-box">✉</div>
+        <p class="card-description">
+          Your enquiry history will be available here in a future update.
+        </p>
+        <span class="coming-soon">Coming Soon</span>
+      </article>
+
+      <article class="card">
+        <h2>Our Services</h2>
+        <div class="icon-box">✦</div>
+        <p class="card-description">
+          Explore website development, graphic design and digital services.
+        </p>
+        <a class="card-link" href="../index.html#services">Explore Services →</a>
+      </article>
+
+      <article class="card">
+        <h2>Need Help?</h2>
+        <div class="icon-box">☎</div>
+        <p class="card-description">
+          Contact Zentro Nex for support and service-related questions.
+        </p>
+        <a class="card-link" href="../index.html#contact">Contact Support →</a>
+      </article>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Zentro Nex. Your Trusted Service Partner.
+    </footer>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

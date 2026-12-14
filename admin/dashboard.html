@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Zentro Nex</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h2>ZENTRO NEX <span>ADMIN</span></h2>
+    <button id="logoutButton" type="button">Logout</button>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="welcome-section">
+      <h1>Admin Dashboard</h1>
+      <p>Welcome to Zentro Nex Control Panel.</p>
+      <p id="adminEmail">Verifying Admin...</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <h3>Total Users</h3>
+        <p id="totalUsers">--</p>
+      </article>
+
+      <article class="stat-card">
+        <h3>Total Services</h3>
+        <p id="totalServices">--</p>
+      </article>
+
+      <article class="stat-card">
+        <h3>New Enquiries</h3>
+        <p id="newEnquiries">--</p>
+      </article>
+
+      <article class="stat-card">
+        <h3>Total Messages</h3>
+        <p id="totalMessages">--</p>
+      </article>
+    </section>
+
+    <section class="admin-modules">
+      <h2>Management</h2>
+
+      <div class="module-grid">
+        <a href="users.html" class="module-card">
+          <h3>User Management</h3>
+          <p>Manage registered users.</p>
+        </a>
+
+        <a href="services.html" class="module-card">
+          <h3>Services Management</h3>
+          <p>Manage company services.</p>
+        </a>
+
+        <a href="messages.html" class="module-card">
+          <h3>Enquiries & Messages</h3>
+          <p>Manage customer enquiries.</p>
+        </a>
+
+        <a href="profile.html" class="module-card">
+          <h3>Admin Profile</h3>
+          <p>View administrator account.</p>
+        </a>
+      </div>
+    </section>
+
+    <p id="dashboardMessage" role="status"></p>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

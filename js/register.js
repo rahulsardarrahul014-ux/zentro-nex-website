@@ -58,6 +58,7 @@ form.addEventListener("submit", async (event) => {
       name,
       email,
       phone,
+      service: "General",
       role: "user",
       emailVerified: false,
       createdAt: serverTimestamp()
