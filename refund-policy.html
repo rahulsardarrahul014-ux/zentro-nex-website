@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Refund Policy | Zentro Nex</title>
+
+    <meta name="description"
+        content="Read the Refund Policy of Zentro Nex. Understand advance payments, cancellations, refunds and digital service payment terms.">
+
+    <meta name="theme-color" content="#0B1F3A">
+
+    <style>
+        :root {
+            --navy: #0B1F3A;
+            --blue: #1769FF;
+            --gold: #FFC857;
+            --light: #F3F6FB;
+            --white: #ffffff;
+            --text: #263449;
+            --muted: #64748B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--navy);
+            color: var(--white);
+            padding: 15px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        #languageSelect {
+            padding: 8px 10px;
+            border: 1px solid var(--gold);
+            border-radius: 6px;
+            background: var(--navy);
+            color: white;
+            cursor: pointer;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--navy), var(--blue));
+            color: var(--white);
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 44px);
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            color: #E5EDFF;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        .policy-card {
+            background: var(--white);
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(11, 31, 58, 0.07);
+        }
+
+        .effective-date {
+            display: inline-block;
+            background: #FFF4D6;
+            color: #745000;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .policy-card h2 {
+            color: var(--navy);
+            font-size: 21px;
+            margin: 28px 0 10px;
+            border-left: 4px solid var(--blue);
+            padding-left: 12px;
+        }
+
+        .policy-card h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .policy-card p {
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        .policy-card ul {
+            padding-left: 25px;
+            margin: 10px 0 18px;
+        }
+
+        .policy-card li {
+            margin-bottom: 9px;
+        }
+
+        .highlight {
+            background: #EEF4FF;
+            border-left: 4px solid var(--blue);
+            padding: 16px;
+            border-radius: 7px;
+            margin: 18px 0;
+        }
+
+        .contact-box {
+            background: var(--navy);
+            color: var(--white);
+            padding: 22px;
+            border-radius: 10px;
+            margin-top: 25px;
+        }
+
+        .contact-box h2 {
+            color: var(--gold);
+            border: none;
+            padding: 0;
+            margin-top: 0;
+        }
+
+        .contact-box a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 50px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+            margin: 18px 0;
+        }
+
+        .footer-links a {
+            color: #DCE8FF;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        #backToTop {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: var(--blue);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            font-size: 20px;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .container {
+                width: 94%;
+                margin: 22px auto;
+            }
+
+            .policy-card {
+                padding: 22px 17px;
+            }
+
+            .hero {
+                padding: 45px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Zentro <span>Nex</span></a>
+
+        <nav>
+            <a href="index.html"
+                data-en="Home"
+                data-hi="होम"
+                data-or="ମୁଖ୍ୟ ପୃଷ୍ଠା">Home</a>
+
+            <a href="terms-and-conditions.html"
+                data-en="Terms"
+                data-hi="नियम और शर्तें"
+                data-or="ନିୟମ ଏବଂ ସର୍ତ୍ତାବଳୀ">Terms</a>
+
+            <a href="privacy-policy.html"
+                data-en="Privacy"
+                data-hi="गोपनीयता"
+                data-or="ଗୋପନୀୟତା">Privacy</a>
+
+            <select id="languageSelect" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+                <option value="or">ଓଡ଼ିଆ</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1
+            data-en="Refund Policy"
+            data-hi="रिफंड नीति"
+            data-or="ରିଫଣ୍ଡ ନୀତି">Refund Policy</h1>
+
+        <p
+            data-en="Our payment, cancellation and refund guidelines for Zentro Nex services."
+            data-hi="Zentro Nex की सेवाओं के भुगतान, कैंसिलेशन और रिफंड से जुड़े नियम।"
+            data-or="Zentro Nex ସେବାଗୁଡ଼ିକର ଦେୟ, ବାତିଲ୍ ଏବଂ ରିଫଣ୍ଡ ସମ୍ବନ୍ଧୀୟ ନିୟମ।">
+            Our payment, cancellation and refund guidelines for Zentro Nex services.
+        </p>
+    </section>
+
+    <main class="container">
+        <div class="policy-card">
+
+            <span class="effective-date"
+                data-en="Effective Date: 15 December 2026"
+                data-hi="लागू होने की तारीख: 15 दिसंबर 2026"
+                data-or="କାର୍ଯ୍ୟକାରୀ ତାରିଖ: 15 ଡିସେମ୍ବର 2026">
+                Effective Date: 15 December 2026
+            </span>
+
+            <h2
+                data-en="1. Introduction"
+                data-hi="1. परिचय"
+                data-or="1. ପରିଚୟ">1. Introduction</h2>
+
+            <p
+                data-en="This Refund Policy explains how refund requests are handled for services provided by Zentro Nex. By purchasing or requesting a service, you agree to the applicable payment and refund terms."
+                data-hi="यह रिफंड नीति बताती है कि Zentro Nex द्वारा दी जाने वाली सेवाओं के लिए रिफंड अनुरोध कैसे संभाले जाते हैं। किसी सेवा को खरीदने या अनुरोध करने पर आप लागू भुगतान और रिफंड नियमों से सहमत होते हैं।"
+                data-or="ଏହି ରିଫଣ୍ଡ ନୀତିରେ Zentro Nex ଦ୍ୱାରା ପ୍ରଦାନ କରାଯାଉଥିବା ସେବା ପାଇଁ ରିଫଣ୍ଡ ଅନୁରୋଧ କିପରି ପରିଚାଳନା କରାଯାଏ ତାହା ବର୍ଣ୍ଣନା କରାଯାଇଛି।">
+                This Refund Policy explains how refund requests are handled for services provided by Zentro Nex.
+            </p>
+
+            <h2
+                data-en="2. Refund Before Work Begins"
+                data-hi="2. काम शुरू होने से पहले रिफंड"
+                data-or="2. କାମ ଆରମ୍ଭ ପୂର୍ବରୁ ରିଫଣ୍ଡ">
+                2. Refund Before Work Begins
+            </h2>
+
+            <div class="highlight">
+                <p
+                    data-en="If a customer requests cancellation before Zentro Nex has started work on the project, the customer will be eligible for a 100% refund of the advance service payment."
+                    data-hi="यदि ग्राहक Zentro Nex द्वारा प्रोजेक्ट पर काम शुरू करने से पहले कैंसिलेशन का अनुरोध करता है, तो ग्राहक को एडवांस सर्विस पेमेंट का 100% रिफंड मिलेगा।"
+                    data-or="ଯଦି Zentro Nex ପ୍ରକଳ୍ପର କାମ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଗ୍ରାହକ ବାତିଲ୍ ଅନୁରୋଧ କରନ୍ତି, ତେବେ ଗ୍ରାହକ ଅଗ୍ରିମ ସେବା ଦେୟର 100% ରିଫଣ୍ଡ ପାଇବାକୁ ଯୋଗ୍ୟ ହେବେ।">
+                    If a customer requests cancellation before Zentro Nex has started work on the project, the customer will be eligible for a 100% refund of the advance service payment.
+                </p>
+            </div>
+
+            <h2
+                data-en="3. Refund After Work Begins"
+                data-hi="3. काम शुरू होने के बाद रिफंड"
+                data-or="3. କାମ ଆରମ୍ଭ ହେବା ପରେ ରିଫଣ୍ଡ">
+                3. Refund After Work Begins
+            </h2>
+
+            <p
+                data-en="If work has already started, the refund amount will be assessed based on the work completed, project progress and reasonable non-recoverable costs already incurred."
+                data-hi="यदि काम शुरू हो चुका है, तो रिफंड की राशि पूरे किए गए काम, प्रोजेक्ट की प्रगति और पहले से हुए उचित तथा वापस न मिलने वाले खर्चों के आधार पर तय की जाएगी।"
+                data-or="ଯଦି କାମ ଆରମ୍ଭ ହୋଇସାରିଛି, ତେବେ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଥିବା କାମ, ପ୍ରକଳ୍ପର ଅଗ୍ରଗତି ଏବଂ ପୂର୍ବରୁ ହୋଇଥିବା ଯୁକ୍ତିସଙ୍ଗତ ଫେରସ୍ତ ହୋଇପାରୁନଥିବା ଖର୍ଚ୍ଚ ଆଧାରରେ ରିଫଣ୍ଡ ରାଶି ନିର୍ଦ୍ଧାରଣ କରାଯିବ।">
+                If work has already started, the refund amount will be assessed based on the work completed, project progress and reasonable non-recoverable costs already incurred.
+            </p>
+
+            <ul>
+                <li
+                    data-en="Completed work may be deducted from the refundable amount."
+                    data-hi="पूरा किए गए काम की कीमत रिफंड राशि से घटाई जा सकती है।"
+                    data-or="ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଥିବା କାମର ମୂଲ୍ୟ ରିଫଣ୍ଡ ରାଶିରୁ କମାଯାଇପାରେ।">
+                    Completed work may be deducted from the refundable amount.
+                </li>
+
+                <li
+                    data-en="Reasonable, documented and non-recoverable third-party expenses may be considered."
+                    data-hi="उचित, प्रमाणित और वापस न मिलने वाले थर्ड-पार्टी खर्चों पर विचार किया जा सकता है।"
+                    data-or="ଯୁକ୍ତିସଙ୍ଗତ, ପ୍ରମାଣିତ ଏବଂ ଫେରସ୍ତ ହୋଇପାରୁନଥିବା ତୃତୀୟ ପକ୍ଷ ଖର୍ଚ୍ଚକୁ ବିଚାର କରାଯାଇପାରେ।">
+                    Reasonable, documented and non-recoverable third-party expenses may be considered.
+                </li>
+
+                <li
+                    data-en="The customer will be informed of the refund calculation."
+                    data-hi="ग्राहक को रिफंड की गणना के बारे में जानकारी दी जाएगी।"
+                    data-or="ରିଫଣ୍ଡ ଗଣନା ବିଷୟରେ ଗ୍ରାହକଙ୍କୁ ସୂଚନା ଦିଆଯିବ।">
+                    The customer will be informed of the refund calculation.
+                </li>
+            </ul>
+
+            <h2
+                data-en="4. If Zentro Nex Cannot Deliver"
+                data-hi="4. यदि Zentro Nex सेवा पूरी नहीं कर पाता"
+                data-or="4. ଯଦି Zentro Nex ସେବା ପ୍ରଦାନ କରିପାରେ ନାହିଁ">
+                4. If Zentro Nex Cannot Deliver
+            </h2>
+
+            <p
+                data-en="If Zentro Nex is unable to deliver an agreed service, the customer may be eligible for a refund for the undelivered portion of the service, subject to the project agreement and applicable law."
+                data-hi="यदि Zentro Nex सहमत सेवा प्रदान करने में असमर्थ होता है, तो प्रोजेक्ट समझौते और लागू कानून के अनुसार ग्राहक को सेवा के उस हिस्से का रिफंड मिल सकता है जो प्रदान नहीं किया गया है।"
+                data-or="ଯଦି Zentro Nex ସହମତ ହୋଇଥିବା ସେବା ପ୍ରଦାନ କରିବାରେ ଅସମର୍ଥ ହୁଏ, ତେବେ ପ୍ରକଳ୍ପ ଚୁକ୍ତି ଏବଂ ପ୍ରଯୁଜ୍ୟ ଆଇନ ଅନୁଯାୟୀ ପ୍ରଦାନ ହୋଇନଥିବା ସେବା ଅଂଶ ପାଇଁ ଗ୍ରାହକ ରିଫଣ୍ଡ ପାଇପାରନ୍ତି।">
+                If Zentro Nex is unable to deliver an agreed service, the customer may be eligible for a refund for the undelivered portion of the service, subject to the project agreement and applicable law.
+            </p>
+
+            <h2
+                data-en="5. Non-Refundable Third-Party Costs"
+                data-hi="5. वापस न मिलने वाले थर्ड-पार्टी खर्च"
+                data-or="5. ଫେରସ୍ତ ହୋଇପାରୁନଥିବା ତୃତୀୟ ପକ୍ଷ ଖର୍ଚ୍ଚ">
+                5. Non-Refundable Third-Party Costs
+            </h2>
+
+            <p
+                data-en="Some external costs may not be refundable once purchased or activated. These may include domain registration, hosting, software subscriptions, premium licences, third-party tools or payment processing charges, where actually incurred and not recoverable."
+                data-hi="कुछ बाहरी खर्च खरीदने या एक्टिवेट होने के बाद वापस नहीं मिल सकते। इनमें डोमेन रजिस्ट्रेशन, होस्टिंग, सॉफ्टवेयर सब्सक्रिप्शन, प्रीमियम लाइसेंस, थर्ड-पार्टी टूल या भुगतान प्रोसेसिंग शुल्क शामिल हो सकते हैं, यदि वे वास्तव में खर्च हो चुके हों और वापस न मिल सकते हों।"
+                data-or="କିଛି ବାହ୍ୟ ଖର୍ଚ୍ଚ କିଣାଯିବା କିମ୍ବା ସକ୍ରିୟ ହେବା ପରେ ଫେରସ୍ତ ହୋଇନପାରେ। ଏଥିରେ ଡୋମେନ୍ ରେଜିଷ୍ଟ୍ରେସନ୍, ହୋଷ୍ଟିଂ, ସଫ୍ଟୱେର୍ ସବସ୍କ୍ରିପସନ୍, ପ୍ରିମିୟମ୍ ଲାଇସେନ୍ସ ଏବଂ ତୃତୀୟ ପକ୍ଷ ଟୁଲ୍ ଅନ୍ତର୍ଭୁକ୍ତ ହୋଇପାରେ।">
+                Some external costs may not be refundable once purchased or activated. These may include domain registration, hosting, software subscriptions, premium licences, third-party tools or payment processing charges, where actually incurred and not recoverable.
+            </p>
+
+            <h2
+                data-en="6. How to Request a Refund"
+                data-hi="6. रिफंड का अनुरोध कैसे करें"
+                data-or="6. ରିଫଣ୍ଡ ପାଇଁ କିପରି ଅନୁରୋଧ କରିବେ">
+                6. How to Request a Refund
+            </h2>
+
+            <p
+                data-en="To request a refund, contact Zentro Nex using the official email address below. Please include:"
+                data-hi="रिफंड का अनुरोध करने के लिए नीचे दिए गए आधिकारिक ईमेल पर Zentro Nex से संपर्क करें। कृपया यह जानकारी दें:"
+                data-or="ରିଫଣ୍ଡ ପାଇଁ ଅନୁରୋଧ କରିବାକୁ ନିମ୍ନରେ ଦିଆଯାଇଥିବା ଅଫିସିଆଲ୍ ଇମେଲ୍ ମାଧ୍ୟମରେ Zentro Nex ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ। ଦୟାକରି ଏହି ସୂଚନା ଦିଅନ୍ତୁ:">
+                To request a refund, contact Zentro Nex using the official email address below. Please include:
+            </p>
+
+            <ul>
+                <li
+                    data-en="Your name and contact details."
+                    data-hi="आपका नाम और संपर्क विवरण।"
+                    data-or="ଆପଣଙ୍କ ନାମ ଏବଂ ଯୋଗାଯୋଗ ବିବରଣୀ।">
+                    Your name and contact details.
+                </li>
+
+                <li
+                    data-en="Service or project name."
+                    data-hi="सेवा या प्रोजेक्ट का नाम।"
+                    data-or="ସେବା କିମ୍ବା ପ୍ରକଳ୍ପର ନାମ।">
+                    Service or project name.
+                </li>
+
+                <li
+                    data-en="Payment date and transaction reference, if available."
+                    data-hi="भुगतान की तारीख और उपलब्ध होने पर ट्रांजैक्शन रेफरेंस।"
+                    data-or="ଦେୟ ତାରିଖ ଏବଂ ଉପଲବ୍ଧ ଥିଲେ ଟ୍ରାଞ୍ଜାକ୍ସନ୍ ରେଫରେନ୍ସ।">
+                    Payment date and transaction reference, if available.
+                </li>
+
+                <li
+                    data-en="Reason for requesting the refund."
+                    data-hi="रिफंड मांगने का कारण।"
+                    data-or="ରିଫଣ୍ଡ ଅନୁରୋଧ କରିବାର କାରଣ।">
+                    Reason for requesting the refund.
+                </li>
+            </ul>
+
+            <h2
+                data-en="7. Refund Review and Processing"
+                data-hi="7. रिफंड की जाँच और प्रक्रिया"
+                data-or="7. ରିଫଣ୍ଡ ଯାଞ୍ଚ ଏବଂ ପ୍ରକ୍ରିୟା">
+                7. Refund Review and Processing
+            </h2>
+
+            <p
+                data-en="Each refund request will be reviewed individually. If approved, the refund will normally be issued through the original payment method where possible. The time taken may depend on the payment provider or bank."
+                data-hi="हर रिफंड अनुरोध की अलग-अलग जाँच की जाएगी। स्वीकृत होने पर, जहाँ संभव हो, रिफंड मूल भुगतान माध्यम से किया जाएगा। इसमें लगने वाला समय पेमेंट प्रोवाइडर या बैंक पर निर्भर हो सकता है।"
+                data-or="ପ୍ରତ୍ୟେକ ରିଫଣ୍ଡ ଅନୁରୋଧକୁ ପୃଥକ୍ ଭାବରେ ଯାଞ୍ଚ କରାଯିବ। ଅନୁମୋଦିତ ହେଲେ, ସମ୍ଭବ ଥିଲେ ମୂଳ ଦେୟ ମାଧ୍ୟମରେ ରିଫଣ୍ଡ କରାଯିବ। ଏଥିପାଇଁ ଲାଗୁଥିବା ସମୟ ପେମେଣ୍ଟ ପ୍ରଦାନକାରୀ କିମ୍ବା ବ୍ୟାଙ୍କ ଉପରେ ନିର୍ଭର କରିପାରେ।">
+                Each refund request will be reviewed individually. If approved, the refund will normally be issued through the original payment method where possible. The time taken may depend on the payment provider or bank.
+            </p>
+
+            <h2
+                data-en="8. Incorrect or Duplicate Payments"
+                data-hi="8. गलत या डुप्लीकेट भुगतान"
+                data-or="8. ଭୁଲ୍ କିମ୍ବା ଡୁପ୍ଲିକେଟ୍ ଦେୟ">
+                8. Incorrect or Duplicate Payments
+            </h2>
+
+            <p
+                data-en="If you believe you have made an incorrect or duplicate payment, contact us with the transaction details so that we can investigate and take appropriate action."
+                data-hi="यदि आपको लगता है कि आपने गलत या डुप्लीकेट भुगतान किया है, तो ट्रांजैक्शन विवरण के साथ हमसे संपर्क करें ताकि हम जाँच करके उचित कार्रवाई कर सकें।"
+                data-or="ଯଦି ଆପଣ ଭୁଲ୍ କିମ୍ବା ଡୁପ୍ଲିକେଟ୍ ଦେୟ କରିଛନ୍ତି ବୋଲି ଭାବୁଛନ୍ତି, ତେବେ ଟ୍ରାଞ୍ଜାକ୍ସନ୍ ବିବରଣୀ ସହିତ ଆମକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ।">
+                If you believe you have made an incorrect or duplicate payment, contact us with the transaction details so that we can investigate and take appropriate action.
+            </p>
+
+            <h2
+                data-en="9. Consumer Rights"
+                data-hi="9. ग्राहक के अधिकार"
+                data-or="9. ଗ୍ରାହକଙ୍କ ଅଧିକାର">
+                9. Consumer Rights
+            </h2>
+
+            <p
+                data-en="Nothing in this policy is intended to limit or exclude any rights or remedies available to customers under applicable Indian consumer protection laws."
+                data-hi="इस नीति का उद्देश्य भारत के लागू उपभोक्ता संरक्षण कानूनों के अंतर्गत ग्राहकों को मिलने वाले किसी भी अधिकार या उपाय को सीमित करना या समाप्त करना नहीं है।"
+                data-or="ଏହି ନୀତିର କୌଣସି ଅଂଶ ଭାରତର ପ୍ରଯୁଜ୍ୟ ଗ୍ରାହକ ସୁରକ୍ଷା ଆଇନ ଅନୁଯାୟୀ ଗ୍ରାହକଙ୍କୁ ମିଳୁଥିବା ଅଧିକାରକୁ ସୀମିତ କିମ୍ବା ବାତିଲ୍ କରିବା ଉଦ୍ଦେଶ୍ୟରେ ନୁହେଁ।">
+                Nothing in this policy is intended to limit or exclude any rights or remedies available to customers under applicable Indian consumer protection laws.
+            </p>
+
+            <h2
+                data-en="10. Changes to This Policy"
+                data-hi="10. इस नीति में बदलाव"
+                data-or="10. ଏହି ନୀତିରେ ପରିବର୍ତ୍ତନ">
+                10. Changes to This Policy
+            </h2>
+
+            <p
+                data-en="Zentro Nex may update this Refund Policy when necessary. The updated version will be published on this page with a revised effective date."
+                data-hi="Zentro Nex आवश्यकता पड़ने पर इस रिफंड नीति को अपडेट कर सकता है। अपडेट किया गया संस्करण नई लागू तारीख के साथ इसी पेज पर प्रकाशित किया जाएगा।"
+                data-or="ଆବଶ୍ୟକ ହେଲେ Zentro Nex ଏହି ରିଫଣ୍ଡ ନୀତିକୁ ଅପଡେଟ୍ କରିପାରେ। ଅପଡେଟ୍ ସଂସ୍କରଣ ନୂତନ କାର୍ଯ୍ୟକାରୀ ତାରିଖ ସହିତ ଏହି ପୃଷ୍ଠାରେ ପ୍ରକାଶିତ ହେବ।">
+                Zentro Nex may update this Refund Policy when necessary. The updated version will be published on this page with a revised effective date.
+            </p>
+
+            <div class="contact-box">
+                <h2
+                    data-en="11. Contact Zentro Nex"
+                    data-hi="11. Zentro Nex से संपर्क करें"
+                    data-or="11. Zentro Nex ସହିତ ଯୋଗାଯୋଗ">
+                    11. Contact Zentro Nex
+                </h2>
+
+                <p><strong>Zentro Nex</strong></p>
+
+                <p>Email:
+                    <a href="mailto:nexzentro@gmail.com">nexzentro@gmail.com</a>
+                </p>
+
+                <p
+                    data-en="Address: Neuti, Mayurbhanj, Odisha – 757042, India"
+                    data-hi="पता: नेउती, मयूरभंज, ओडिशा – 757042, भारत"
+                    data-or="ଠିକଣା: ନେଉତି, ମୟୂରଭଞ୍ଜ, ଓଡ଼ିଶା – 757042, ଭାରତ">
+                    Address: Neuti, Mayurbhanj, Odisha – 757042, India
+                </p>
+
+                <p
+                    data-en="For refund-related questions, please contact us by email."
+                    data-hi="रिफंड से जुड़े सवालों के लिए कृपया हमें ईमेल करें।"
+                    data-or="ରିଫଣ୍ଡ ସମ୍ବନ୍ଧୀୟ ପ୍ରଶ୍ନ ପାଇଁ ଦୟାକରି ଆମକୁ ଇମେଲ୍ କରନ୍ତୁ।">
+                    For refund-related questions, please contact us by email.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>Zentro Nex</strong> — Your Trusted Service Partner</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-and-conditions.html">Terms & Conditions</a>
+            <a href="refund-policy.html">Refund Policy</a>
+            <a href="cancellation-policy.html">Cancellation Policy</a>
+            <a href="service-delivery-policy.html">Service Delivery</a>
+            <a href="cookie-policy.html">Cookie Policy</a>
+            <a href="disclaimer.html">Disclaimer</a>
+        </div>
+
+        <p>© <span id="currentYear"></span> Zentro Nex. All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const languageSelect = document.getElementById("languageSelect");
+
+            function changeLanguage(language) {
+
+                document.querySelectorAll("[data-en]").forEach(function (element) {
+
+                    const translatedText = element.getAttribute("data-" + language);
+
+                    if (translatedText) {
+                        element.textContent = translatedText;
+                    }
+
+                });
+
+                document.documentElement.lang = language;
+
+                localStorage.setItem("zentroNexLanguage", language);
+
+                languageSelect.value = language;
+            }
+
+            const savedLanguage =
+                localStorage.getItem("zentroNexLanguage") || "en";
+
+            changeLanguage(savedLanguage);
+
+            languageSelect.addEventListener("change", function () {
+                changeLanguage(this.value);
+            });
+
+            document.getElementById("currentYear").textContent =
+                new Date().getFullYear();
+
+            const backToTop = document.getElementById("backToTop");
+
+            window.addEventListener("scroll", function () {
+                backToTop.style.display =
+                    window.scrollY > 300 ? "block" : "none";
+            });
+
+            backToTop.addEventListener("click", function () {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+
+        });
+    </script>
+
+</body>
+</html>

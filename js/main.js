@@ -1,4 +1,3 @@
-
 "use strict";
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -11,36 +10,41 @@ document.addEventListener("DOMContentLoaded", () => {
   const navMenu = document.getElementById("navMenu");
 
   function closeMenu() {
+    if (!menuToggle || !navMenu) return;
+
     navMenu.classList.remove("active");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "Open navigation");
     menuToggle.textContent = "☰";
   }
 
-  menuToggle.addEventListener("click", () => {
+  if (menuToggle && navMenu) {
 
-    const isOpen = navMenu.classList.toggle("active");
+    menuToggle.addEventListener("click", () => {
 
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
+      const isOpen = navMenu.classList.toggle("active");
 
-    menuToggle.setAttribute(
-      "aria-label",
-      isOpen ? "Close navigation" : "Open navigation"
-    );
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
 
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-  });
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+      );
 
-  navMenu.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", closeMenu);
-  });
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+  }
+
 
   // =================================
   // 2. THREE LANGUAGE SYSTEM
   // =================================
 
-  const languageToggle =
-    document.getElementById("languageToggle");
+  const languageToggle = document.getElementById("languageToggle");
 
   const languages = ["en", "hi", "or"];
 
@@ -50,126 +54,149 @@ document.addEventListener("DOMContentLoaded", () => {
     or: "English"
   };
 
-  let currentLanguage = "en";
+  const titles = {
+    en: "Zentro Nex | Your Trusted Service Partner",
+    hi: "Zentro Nex | आपका विश्वसनीय सेवा भागीदार",
+    or: "Zentro Nex | ଆପଣଙ୍କ ବିଶ୍ୱସ୍ତ ସେବା ସହଯୋଗୀ"
+  };
 
   function changeLanguage(language) {
 
     if (!languages.includes(language)) return;
 
-    currentLanguage = language;
+    // Translate all available elements
+    document.querySelectorAll("[data-en], [data-hi], [data-or]")
+      .forEach(element => {
 
-    document.querySelectorAll(
-      "[data-en][data-hi][data-or]"
-    ).forEach(element => {
+        const translatedText = element.getAttribute(`data-${language}`);
 
-      const translatedText =
-        element.getAttribute(`data-${language}`);
+        if (translatedText !== null) {
+          element.textContent = translatedText;
+        }
 
-      if (translatedText !== null) {
-        element.textContent = translatedText;
-      }
+      });
 
-    });
-
+    // Update document language
     document.documentElement.lang = language;
 
-    document.body.classList.toggle(
-      "lang-hi",
-      language === "hi"
-    );
+    // Update language classes
+    document.body.classList.toggle("lang-hi", language === "hi");
+    document.body.classList.toggle("lang-or", language === "or");
 
-    document.body.classList.toggle(
-      "lang-or",
-      language === "or"
-    );
+    // Update language button
+    if (languageToggle) {
 
-    languageToggle.textContent =
-      languageNames[language];
+      languageToggle.textContent = languageNames[language];
 
-    languageToggle.setAttribute(
-      "aria-label",
-      "Change website language"
-    );
+      languageToggle.setAttribute(
+        "aria-label",
+        "Change website language"
+      );
+    }
 
-    // Update page title
-    const titles = {
-      en: "Zentro Nex | Your Trusted Service Partner",
-      hi: "Zentro Nex | आपका विश्वसनीय सेवा भागीदार",
-      or: "Zentro Nex | ଆପଣଙ୍କ ବିଶ୍ୱସ୍ତ ସେବା ସହଯୋଗୀ"
-    };
-
+    // Update browser title
     document.title = titles[language];
+
+    // Save selected language
+    localStorage.setItem("zentroNexLanguage", language);
   }
 
-  languageToggle.addEventListener("click", () => {
+  if (languageToggle) {
 
-    const currentIndex =
-      languages.indexOf(currentLanguage);
+    languageToggle.addEventListener("click", () => {
 
-    const nextIndex =
-      (currentIndex + 1) % languages.length;
+      const savedLanguage =
+        localStorage.getItem("zentroNexLanguage") || "en";
 
-    changeLanguage(languages[nextIndex]);
+      const currentIndex = languages.indexOf(savedLanguage);
 
-  });
+      const nextIndex = (currentIndex + 1) % languages.length;
 
-  // Default language
-  changeLanguage("en");
+      changeLanguage(languages[nextIndex]);
+    });
+  }
+
+  // Restore saved language
+  const savedLanguage =
+    localStorage.getItem("zentroNexLanguage") || "en";
+
+  changeLanguage(savedLanguage);
+
 
   // =================================
   // 3. CURRENT YEAR
   // =================================
 
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
+  const yearElement = document.getElementById("year");
 
-  
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
 
-});
 
+  // =================================
+  // 4. PORTFOLIO IMAGE LIGHTBOX
+  // =================================
 
-// ZENTRO NEX PORTFOLIO IMAGE ZOOM
+  const portfolioImages =
+    document.querySelectorAll(".portfolio-card img");
 
-const portfolioImages = document.querySelectorAll(".portfolio-card img");
+  const lightbox = document.getElementById("imageLightbox");
+  const lightboxImage = document.getElementById("lightboxImage");
+  const closeLightbox = document.getElementById("lightboxClose");
 
-const lightbox = document.getElementById("imageLightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const closeLightbox = document.getElementById("lightboxClose");
+  if (lightbox && lightboxImage && closeLightbox) {
 
-// Open image
-portfolioImages.forEach((img) => {
-    img.addEventListener("click", () => {
+    // Open image
+    portfolioImages.forEach(img => {
+
+      img.addEventListener("click", () => {
+
         lightboxImage.src = img.src;
         lightboxImage.alt = img.alt;
 
         lightbox.classList.add("active");
         document.body.style.overflow = "hidden";
+
+      });
+
     });
-});
 
-// Close image
-function hideLightbox() {
-    lightbox.classList.remove("active");
-    lightboxImage.src = "";
-    document.body.style.overflow = "";
-}
+    // Close image
+    function hideLightbox() {
 
-closeLightbox.addEventListener("click", hideLightbox);
+      lightbox.classList.remove("active");
+      lightboxImage.src = "";
+      document.body.style.overflow = "";
 
-// Click outside image to close
-lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) {
-        hideLightbox();
     }
-});
 
-// Click enlarged image to close
-lightboxImage.addEventListener("click", hideLightbox);
+    closeLightbox.addEventListener("click", hideLightbox);
 
-// ESC key to close
-document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && lightbox.classList.contains("active")) {
+    // Click outside image to close
+    lightbox.addEventListener("click", event => {
+
+      if (event.target === lightbox) {
         hideLightbox();
-    }
-});
+      }
 
+    });
+
+    // Click enlarged image to close
+    lightboxImage.addEventListener("click", hideLightbox);
+
+    // ESC key to close
+    document.addEventListener("keydown", event => {
+
+      if (
+        event.key === "Escape" &&
+        lightbox.classList.contains("active")
+      ) {
+        hideLightbox();
+      }
+
+    });
+
+  }
+
+});
