@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -11,14 +12,9 @@
         content="Read the Privacy Policy of Zentro Nex to understand how we collect, use, protect and manage your personal information.">
 
     <meta name="robots" content="index, follow">
-
     <meta name="theme-color" content="#0B1F3A">
 
     <style>
-        /* ==============================
-           ZENTRO NEX PRIVACY POLICY
-        ============================== */
-
         :root {
             --primary: #0B1F3A;
             --secondary: #1769FF;
@@ -54,7 +50,8 @@
             color: inherit;
         }
 
-        button {
+        button,
+        select {
             font-family: inherit;
         }
 
@@ -86,7 +83,8 @@
             letter-spacing: 0.5px;
         }
 
-        .logo span {
+        .logo span,
+        .footer-logo span {
             color: var(--accent);
         }
 
@@ -165,6 +163,67 @@
             border: 1px solid var(--border);
         }
 
+        /* PDF AND PRINT BUTTONS */
+
+        .policy-actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 25px;
+        }
+
+        .action-btn {
+            min-height: 48px;
+            min-width: 175px;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            transition: 0.3s;
+        }
+
+        .download-btn {
+            background: var(--primary);
+            color: white;
+        }
+
+        .download-btn:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+        }
+
+        .print-btn {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
+        .print-btn:hover {
+            background: #F0B52E;
+            transform: translateY(-2px);
+        }
+
+        .action-btn:disabled {
+            opacity: 0.65;
+            cursor: wait;
+            transform: none;
+        }
+
+        .action-note {
+            text-align: center;
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: -10px;
+            margin-bottom: 25px;
+        }
+
         .updated {
             background: #EDF4FF;
             border-left: 4px solid var(--secondary);
@@ -198,6 +257,7 @@
         .policy-section h2::before {
             content: "";
             display: block;
+            flex-shrink: 0;
             width: 5px;
             height: 23px;
             background: var(--secondary);
@@ -252,10 +312,6 @@
             font-size: 24px;
             font-weight: 800;
             margin-bottom: 10px;
-        }
-
-        .footer-logo span {
-            color: var(--accent);
         }
 
         .footer p {
@@ -351,6 +407,17 @@
                 padding: 22px 17px;
             }
 
+            .policy-actions {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+
+            .action-btn {
+                width: 100%;
+                min-height: 48px;
+            }
+
             .policy-section h2 {
                 font-size: 18px;
             }
@@ -364,6 +431,80 @@
                 gap: 12px;
             }
         }
+
+        /* PRINT SETTINGS */
+
+        @media print {
+
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+
+            html,
+            body {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                font-size: 11pt;
+                line-height: 1.5;
+            }
+
+            .header,
+            .hero,
+            .footer,
+            .back-top,
+            .policy-actions,
+            .action-note {
+                display: none !important;
+            }
+
+            .container {
+                width: 100%;
+                max-width: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            .policy-card {
+                border: none;
+                box-shadow: none;
+                border-radius: 0;
+                padding: 0;
+                width: 100%;
+            }
+
+            .updated {
+                background: #EDF4FF !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .policy-section {
+                break-inside: auto;
+                page-break-inside: auto;
+            }
+
+            .policy-section h2 {
+                break-after: avoid;
+                page-break-after: avoid;
+            }
+
+            .contact-box {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            a {
+                color: #000000 !important;
+                text-decoration: none;
+            }
+
+            .policy-section h2::before {
+                background: #1769FF !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
     </style>
 </head>
 
@@ -372,7 +513,6 @@
     <!-- HEADER -->
 
     <header class="header">
-
         <nav class="navbar">
 
             <a href="index.html" class="logo">
@@ -399,11 +539,8 @@
                 </a>
 
             </div>
-
         </nav>
-
     </header>
-
 
     <!-- HERO SECTION -->
 
@@ -429,12 +566,45 @@
 
     </section>
 
-
     <!-- POLICY CONTENT -->
 
     <main class="container">
 
-        <div class="policy-card">
+        <!-- DOWNLOAD AND PRINT CONTROLS -->
+
+        <div class="policy-actions">
+
+            <button type="button"
+                class="action-btn download-btn"
+                id="downloadPolicyBtn"
+                onclick="downloadPolicyPDF()"
+                data-en="↓ Download PDF"
+                data-hi="↓ PDF डाउनलोड करें"
+                data-or="↓ PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ">
+                ↓ Download PDF
+            </button>
+
+            <button type="button"
+                class="action-btn print-btn"
+                onclick="window.print()"
+                data-en="▤ Print Policy"
+                data-hi="▤ प्रिंट करें"
+                data-or="▤ ପ୍ରିଣ୍ଟ କରନ୍ତୁ">
+                ▤ Print Policy
+            </button>
+
+        </div>
+
+        <p class="action-note"
+            data-en="Download this policy as a PDF or print a copy for your records."
+            data-hi="इस नीति को PDF में डाउनलोड करें या अपने रिकॉर्ड के लिए प्रिंट करें।"
+            data-or="ଏହି ନୀତିକୁ PDF ଭାବରେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ କିମ୍ବା ପ୍ରିଣ୍ଟ କରନ୍ତୁ।">
+            Download this policy as a PDF or print a copy for your records.
+        </p>
+
+        <!-- POLICY CARD: PDF CONTENT -->
+
+        <div class="policy-card" id="policyContent">
 
             <div class="updated">
 
@@ -448,7 +618,6 @@
                 15 December 2026
 
             </div>
-
 
             <!-- SECTION 1 -->
 
@@ -471,7 +640,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 2 -->
 
@@ -546,7 +714,6 @@
 
             </section>
 
-
             <!-- SECTION 3 -->
 
             <section class="policy-section">
@@ -620,7 +787,6 @@
 
             </section>
 
-
             <!-- SECTION 4 -->
 
             <section class="policy-section">
@@ -653,7 +819,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 5 -->
 
@@ -688,7 +853,6 @@
 
             </section>
 
-
             <!-- SECTION 6 -->
 
             <section class="policy-section">
@@ -712,7 +876,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 7 -->
 
@@ -738,7 +901,6 @@
 
             </section>
 
-
             <!-- SECTION 8 -->
 
             <section class="policy-section">
@@ -762,7 +924,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 9 -->
 
@@ -788,7 +949,6 @@
 
             </section>
 
-
             <!-- SECTION 10 -->
 
             <section class="policy-section">
@@ -812,7 +972,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 11 -->
 
@@ -838,7 +997,6 @@
 
             </section>
 
-
             <!-- SECTION 12 -->
 
             <section class="policy-section">
@@ -862,7 +1020,6 @@
                 </p>
 
             </section>
-
 
             <!-- SECTION 13 -->
 
@@ -916,7 +1073,6 @@
         </div>
 
     </main>
-
 
     <!-- FOOTER -->
 
@@ -984,7 +1140,6 @@
 
     </footer>
 
-
     <!-- BACK TO TOP BUTTON -->
 
     <button class="back-top"
@@ -993,10 +1148,89 @@
         ↑
     </button>
 
+    <!-- PDF LIBRARY -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
 
     <!-- JAVASCRIPT -->
 
     <script>
+
+        // DOWNLOAD POLICY AS PDF
+
+        async function downloadPolicyPDF() {
+
+            const policyContent =
+                document.getElementById("policyContent");
+
+            const downloadButton =
+                document.getElementById("downloadPolicyBtn");
+
+            if (!policyContent) {
+                alert("Policy content not found.");
+                return;
+            }
+
+            if (typeof html2pdf === "undefined") {
+                alert("PDF library could not load. Please check your internet connection and try again.");
+                return;
+            }
+
+            const originalText = downloadButton.textContent;
+
+            downloadButton.disabled = true;
+            downloadButton.textContent = "Preparing PDF...";
+
+            const options = {
+                margin: [10, 10, 10, 10],
+
+                filename: "Zentro-Nex-Privacy-Policy.pdf",
+
+                image: {
+                    type: "jpeg",
+                    quality: 0.98
+                },
+
+                html2canvas: {
+                    scale: 2,
+                    useCORS: true,
+                    scrollY: 0,
+                    backgroundColor: "#FFFFFF"
+                },
+
+                jsPDF: {
+                    unit: "mm",
+                    format: "a4",
+                    orientation: "portrait"
+                },
+
+                pagebreak: {
+                    mode: ["css", "legacy"]
+                }
+            };
+
+            try {
+
+                await html2pdf()
+                    .set(options)
+                    .from(policyContent)
+                    .save();
+
+            } catch (error) {
+
+                console.error("PDF generation error:", error);
+
+                alert("Unable to generate PDF. Please try again.");
+
+            } finally {
+
+                downloadButton.disabled = false;
+                downloadButton.textContent = originalText;
+
+            }
+
+        }
+
 
         document.addEventListener("DOMContentLoaded", function () {
 

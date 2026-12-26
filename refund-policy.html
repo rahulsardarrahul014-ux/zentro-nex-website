@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,6 +11,7 @@
     <meta name="description"
         content="Read the Refund Policy of Zentro Nex. Understand advance payments, cancellations, refunds and digital service payment terms.">
 
+    <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0B1F3A">
 
     <style>
@@ -27,6 +29,9 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        html {
             scroll-behavior: smooth;
         }
 
@@ -36,6 +41,17 @@
             color: var(--text);
             line-height: 1.7;
         }
+
+        a {
+            text-decoration: none;
+        }
+
+        button,
+        select {
+            font-family: inherit;
+        }
+
+        /* HEADER */
 
         header {
             background: var(--navy);
@@ -56,7 +72,6 @@
             font-size: 25px;
             font-weight: 800;
             color: var(--white);
-            text-decoration: none;
         }
 
         .logo span {
@@ -72,7 +87,6 @@
 
         nav a {
             color: var(--white);
-            text-decoration: none;
             font-size: 14px;
             transition: 0.3s;
         }
@@ -89,6 +103,8 @@
             color: white;
             cursor: pointer;
         }
+
+        /* HERO */
 
         .hero {
             background: linear-gradient(135deg, var(--navy), var(--blue));
@@ -108,11 +124,53 @@
             margin: auto;
         }
 
+        /* MAIN */
+
         .container {
             width: 90%;
             max-width: 1000px;
             margin: 40px auto;
         }
+
+        /* POLICY ACTION BUTTONS */
+
+        .policy-actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+        }
+
+        .policy-actions button {
+            border: none;
+            padding: 13px 24px;
+            min-height: 46px;
+            border-radius: 8px;
+            background: var(--blue);
+            color: white;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .policy-actions button:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        #printPolicyBtn {
+            background: var(--navy);
+        }
+
+        .policy-actions button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        /* POLICY CARD */
 
         .policy-card {
             background: var(--white);
@@ -182,8 +240,9 @@
 
         .contact-box a {
             color: var(--gold);
-            text-decoration: none;
         }
+
+        /* FOOTER */
 
         footer {
             background: var(--navy);
@@ -203,13 +262,14 @@
 
         .footer-links a {
             color: #DCE8FF;
-            text-decoration: none;
             font-size: 13px;
         }
 
         .footer-links a:hover {
             color: var(--gold);
         }
+
+        /* BACK TO TOP */
 
         #backToTop {
             position: fixed;
@@ -227,7 +287,10 @@
             z-index: 999;
         }
 
+        /* MOBILE */
+
         @media (max-width: 650px) {
+
             header {
                 justify-content: center;
                 text-align: center;
@@ -235,6 +298,7 @@
 
             nav {
                 justify-content: center;
+                gap: 12px;
             }
 
             .container {
@@ -249,16 +313,99 @@
             .hero {
                 padding: 45px 18px;
             }
+
+            .policy-actions {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+
+            .policy-actions button {
+                width: 100%;
+                padding: 12px 7px;
+                font-size: 13px;
+            }
+
+            .policy-card h2 {
+                font-size: 18px;
+            }
         }
+
+        /* PRINT */
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        @media print {
+
+            body {
+                background: white !important;
+                color: black !important;
+                font-size: 12pt;
+            }
+
+            header,
+            .hero,
+            footer,
+            #backToTop,
+            .policy-actions {
+                display: none !important;
+            }
+
+            .container {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+            }
+
+            .policy-card {
+                width: 100%;
+                padding: 0;
+                margin: 0;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .policy-card h2 {
+                break-after: avoid;
+            }
+
+            .policy-card p,
+            .policy-card li {
+                orphans: 3;
+                widows: 3;
+            }
+
+            .highlight,
+            .contact-box {
+                break-inside: avoid;
+            }
+
+            a {
+                color: black !important;
+                text-decoration: none !important;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
+    <!-- HEADER -->
+
     <header>
-        <a href="index.html" class="logo">Zentro <span>Nex</span></a>
+
+        <a href="index.html" class="logo">
+            Zentro <span>Nex</span>
+        </a>
 
         <nav>
+
             <a href="index.html"
                 data-en="Home"
                 data-hi="होम"
@@ -279,14 +426,22 @@
                 <option value="hi">हिन्दी</option>
                 <option value="or">ଓଡ଼ିଆ</option>
             </select>
+
         </nav>
+
     </header>
 
+
+    <!-- HERO -->
+
     <section class="hero">
+
         <h1
             data-en="Refund Policy"
             data-hi="रिफंड नीति"
-            data-or="ରିଫଣ୍ଡ ନୀତି">Refund Policy</h1>
+            data-or="ରିଫଣ୍ଡ ନୀତି">
+            Refund Policy
+        </h1>
 
         <p
             data-en="Our payment, cancellation and refund guidelines for Zentro Nex services."
@@ -294,9 +449,41 @@
             data-or="Zentro Nex ସେବାଗୁଡ଼ିକର ଦେୟ, ବାତିଲ୍ ଏବଂ ରିଫଣ୍ଡ ସମ୍ବନ୍ଧୀୟ ନିୟମ।">
             Our payment, cancellation and refund guidelines for Zentro Nex services.
         </p>
+
     </section>
 
+
+    <!-- MAIN CONTENT -->
+
     <main class="container">
+
+        <!-- DOWNLOAD AND PRINT BUTTONS -->
+
+        <div class="policy-actions">
+
+            <button type="button"
+                id="downloadPdfBtn"
+                onclick="downloadPolicyPDF()"
+                data-en="Download PDF"
+                data-hi="PDF डाउनलोड करें"
+                data-or="PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ">
+                Download PDF
+            </button>
+
+            <button type="button"
+                id="printPolicyBtn"
+                onclick="printPolicy()"
+                data-en="Print Policy"
+                data-hi="पॉलिसी प्रिंट करें"
+                data-or="ନୀତି ପ୍ରିଣ୍ଟ୍ କରନ୍ତୁ">
+                Print Policy
+            </button>
+
+        </div>
+
+
+        <!-- POLICY CONTENT -->
+
         <div class="policy-card">
 
             <span class="effective-date"
@@ -306,10 +493,13 @@
                 Effective Date: 15 December 2026
             </span>
 
+
             <h2
                 data-en="1. Introduction"
                 data-hi="1. परिचय"
-                data-or="1. ପରିଚୟ">1. Introduction</h2>
+                data-or="1. ପରିଚୟ">
+                1. Introduction
+            </h2>
 
             <p
                 data-en="This Refund Policy explains how refund requests are handled for services provided by Zentro Nex. By purchasing or requesting a service, you agree to the applicable payment and refund terms."
@@ -317,6 +507,7 @@
                 data-or="ଏହି ରିଫଣ୍ଡ ନୀତିରେ Zentro Nex ଦ୍ୱାରା ପ୍ରଦାନ କରାଯାଉଥିବା ସେବା ପାଇଁ ରିଫଣ୍ଡ ଅନୁରୋଧ କିପରି ପରିଚାଳନା କରାଯାଏ ତାହା ବର୍ଣ୍ଣନା କରାଯାଇଛି।">
                 This Refund Policy explains how refund requests are handled for services provided by Zentro Nex.
             </p>
+
 
             <h2
                 data-en="2. Refund Before Work Begins"
@@ -326,13 +517,16 @@
             </h2>
 
             <div class="highlight">
+
                 <p
                     data-en="If a customer requests cancellation before Zentro Nex has started work on the project, the customer will be eligible for a 100% refund of the advance service payment."
                     data-hi="यदि ग्राहक Zentro Nex द्वारा प्रोजेक्ट पर काम शुरू करने से पहले कैंसिलेशन का अनुरोध करता है, तो ग्राहक को एडवांस सर्विस पेमेंट का 100% रिफंड मिलेगा।"
                     data-or="ଯଦି Zentro Nex ପ୍ରକଳ୍ପର କାମ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଗ୍ରାହକ ବାତିଲ୍ ଅନୁରୋଧ କରନ୍ତି, ତେବେ ଗ୍ରାହକ ଅଗ୍ରିମ ସେବା ଦେୟର 100% ରିଫଣ୍ଡ ପାଇବାକୁ ଯୋଗ୍ୟ ହେବେ।">
                     If a customer requests cancellation before Zentro Nex has started work on the project, the customer will be eligible for a 100% refund of the advance service payment.
                 </p>
+
             </div>
+
 
             <h2
                 data-en="3. Refund After Work Begins"
@@ -349,6 +543,7 @@
             </p>
 
             <ul>
+
                 <li
                     data-en="Completed work may be deducted from the refundable amount."
                     data-hi="पूरा किए गए काम की कीमत रिफंड राशि से घटाई जा सकती है।"
@@ -369,7 +564,9 @@
                     data-or="ରିଫଣ୍ଡ ଗଣନା ବିଷୟରେ ଗ୍ରାହକଙ୍କୁ ସୂଚନା ଦିଆଯିବ।">
                     The customer will be informed of the refund calculation.
                 </li>
+
             </ul>
+
 
             <h2
                 data-en="4. If Zentro Nex Cannot Deliver"
@@ -385,6 +582,7 @@
                 If Zentro Nex is unable to deliver an agreed service, the customer may be eligible for a refund for the undelivered portion of the service, subject to the project agreement and applicable law.
             </p>
 
+
             <h2
                 data-en="5. Non-Refundable Third-Party Costs"
                 data-hi="5. वापस न मिलने वाले थर्ड-पार्टी खर्च"
@@ -398,6 +596,7 @@
                 data-or="କିଛି ବାହ୍ୟ ଖର୍ଚ୍ଚ କିଣାଯିବା କିମ୍ବା ସକ୍ରିୟ ହେବା ପରେ ଫେରସ୍ତ ହୋଇନପାରେ। ଏଥିରେ ଡୋମେନ୍ ରେଜିଷ୍ଟ୍ରେସନ୍, ହୋଷ୍ଟିଂ, ସଫ୍ଟୱେର୍ ସବସ୍କ୍ରିପସନ୍, ପ୍ରିମିୟମ୍ ଲାଇସେନ୍ସ ଏବଂ ତୃତୀୟ ପକ୍ଷ ଟୁଲ୍ ଅନ୍ତର୍ଭୁକ୍ତ ହୋଇପାରେ।">
                 Some external costs may not be refundable once purchased or activated. These may include domain registration, hosting, software subscriptions, premium licences, third-party tools or payment processing charges, where actually incurred and not recoverable.
             </p>
+
 
             <h2
                 data-en="6. How to Request a Refund"
@@ -414,6 +613,7 @@
             </p>
 
             <ul>
+
                 <li
                     data-en="Your name and contact details."
                     data-hi="आपका नाम और संपर्क विवरण।"
@@ -441,7 +641,9 @@
                     data-or="ରିଫଣ୍ଡ ଅନୁରୋଧ କରିବାର କାରଣ।">
                     Reason for requesting the refund.
                 </li>
+
             </ul>
+
 
             <h2
                 data-en="7. Refund Review and Processing"
@@ -457,6 +659,7 @@
                 Each refund request will be reviewed individually. If approved, the refund will normally be issued through the original payment method where possible. The time taken may depend on the payment provider or bank.
             </p>
 
+
             <h2
                 data-en="8. Incorrect or Duplicate Payments"
                 data-hi="8. गलत या डुप्लीकेट भुगतान"
@@ -470,6 +673,7 @@
                 data-or="ଯଦି ଆପଣ ଭୁଲ୍ କିମ୍ବା ଡୁପ୍ଲିକେଟ୍ ଦେୟ କରିଛନ୍ତି ବୋଲି ଭାବୁଛନ୍ତି, ତେବେ ଟ୍ରାଞ୍ଜାକ୍ସନ୍ ବିବରଣୀ ସହିତ ଆମକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ।">
                 If you believe you have made an incorrect or duplicate payment, contact us with the transaction details so that we can investigate and take appropriate action.
             </p>
+
 
             <h2
                 data-en="9. Consumer Rights"
@@ -485,6 +689,7 @@
                 Nothing in this policy is intended to limit or exclude any rights or remedies available to customers under applicable Indian consumer protection laws.
             </p>
 
+
             <h2
                 data-en="10. Changes to This Policy"
                 data-hi="10. इस नीति में बदलाव"
@@ -499,7 +704,11 @@
                 Zentro Nex may update this Refund Policy when necessary. The updated version will be published on this page with a revised effective date.
             </p>
 
+
+            <!-- CONTACT -->
+
             <div class="contact-box">
+
                 <h2
                     data-en="11. Contact Zentro Nex"
                     data-hi="11. Zentro Nex से संपर्क करें"
@@ -509,8 +718,11 @@
 
                 <p><strong>Zentro Nex</strong></p>
 
-                <p>Email:
-                    <a href="mailto:nexzentro@gmail.com">nexzentro@gmail.com</a>
+                <p>
+                    Email:
+                    <a href="mailto:nexzentro@gmail.com">
+                        nexzentro@gmail.com
+                    </a>
                 </p>
 
                 <p
@@ -526,15 +738,22 @@
                     data-or="ରିଫଣ୍ଡ ସମ୍ବନ୍ଧୀୟ ପ୍ରଶ୍ନ ପାଇଁ ଦୟାକରି ଆମକୁ ଇମେଲ୍ କରନ୍ତୁ।">
                     For refund-related questions, please contact us by email.
                 </p>
+
             </div>
 
         </div>
+
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
+
         <p><strong>Zentro Nex</strong> — Your Trusted Service Partner</p>
 
         <div class="footer-links">
+
             <a href="index.html">Home</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-and-conditions.html">Terms & Conditions</a>
@@ -543,23 +762,50 @@
             <a href="service-delivery-policy.html">Service Delivery</a>
             <a href="cookie-policy.html">Cookie Policy</a>
             <a href="disclaimer.html">Disclaimer</a>
+
         </div>
 
-        <p>© <span id="currentYear"></span> Zentro Nex. All Rights Reserved.</p>
+        <p>
+            © <span id="currentYear"></span>
+            Zentro Nex. All Rights Reserved.
+        </p>
+
     </footer>
+
+
+    <!-- BACK TO TOP -->
 
     <button id="backToTop" aria-label="Back to top">↑</button>
 
+
+    <!-- PDF LIBRARY -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.3/html2pdf.bundle.min.js"></script>
+
+
+    <!-- JAVASCRIPT -->
+
     <script>
+
+        // LANGUAGE SWITCHER
+
         document.addEventListener("DOMContentLoaded", function () {
 
-            const languageSelect = document.getElementById("languageSelect");
+            const languageSelect =
+                document.getElementById("languageSelect");
+
+            const supportedLanguages = ["en", "hi", "or"];
 
             function changeLanguage(language) {
 
+                if (!supportedLanguages.includes(language)) {
+                    language = "en";
+                }
+
                 document.querySelectorAll("[data-en]").forEach(function (element) {
 
-                    const translatedText = element.getAttribute("data-" + language);
+                    const translatedText =
+                        element.getAttribute("data-" + language);
 
                     if (translatedText) {
                         element.textContent = translatedText;
@@ -574,33 +820,140 @@
                 languageSelect.value = language;
             }
 
+
+            // RESTORE LANGUAGE
+
             const savedLanguage =
                 localStorage.getItem("zentroNexLanguage") || "en";
 
             changeLanguage(savedLanguage);
 
+
+            // CHANGE LANGUAGE
+
             languageSelect.addEventListener("change", function () {
+
                 changeLanguage(this.value);
+
             });
+
+
+            // CURRENT YEAR
 
             document.getElementById("currentYear").textContent =
                 new Date().getFullYear();
 
-            const backToTop = document.getElementById("backToTop");
+
+            // BACK TO TOP
+
+            const backToTop =
+                document.getElementById("backToTop");
 
             window.addEventListener("scroll", function () {
+
                 backToTop.style.display =
                     window.scrollY > 300 ? "block" : "none";
+
             });
 
             backToTop.addEventListener("click", function () {
+
                 window.scrollTo({
                     top: 0,
                     behavior: "smooth"
                 });
+
             });
 
         });
+
+
+        // DOWNLOAD PDF
+
+        async function downloadPolicyPDF() {
+
+            const element =
+                document.querySelector(".policy-card");
+
+            const button =
+                document.getElementById("downloadPdfBtn");
+
+            if (!element) {
+                alert("Policy content not found.");
+                return;
+            }
+
+            if (typeof html2pdf === "undefined") {
+                alert("PDF library could not load. Please check your internet connection.");
+                return;
+            }
+
+            const originalText = button.textContent;
+
+            button.disabled = true;
+            button.textContent = "Preparing PDF...";
+
+            try {
+
+                const options = {
+
+                    margin: [10, 10, 10, 10],
+
+                    filename: "Zentro-Nex-Refund-Policy.pdf",
+
+                    image: {
+                        type: "jpeg",
+                        quality: 0.98
+                    },
+
+                    html2canvas: {
+                        scale: 2,
+                        useCORS: true,
+                        backgroundColor: "#FFFFFF",
+                        scrollY: 0
+                    },
+
+                    jsPDF: {
+                        unit: "mm",
+                        format: "a4",
+                        orientation: "portrait"
+                    },
+
+                    pagebreak: {
+                        mode: ["css", "legacy"]
+                    }
+
+                };
+
+                await html2pdf()
+                    .set(options)
+                    .from(element)
+                    .save();
+
+            } catch (error) {
+
+                console.error("PDF Download Error:", error);
+
+                alert("PDF download failed. Please try again.");
+
+            } finally {
+
+                button.disabled = false;
+                button.textContent = originalText;
+
+            }
+
+        }
+
+
+        // PRINT POLICY
+
+        function printPolicy() {
+
+            window.print();
+
+        }
+
     </script>
 
 </body>
