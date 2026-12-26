@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Terms & Conditions | Zentro Nex</title>
+
+    <meta name="description"
+        content="Read the Terms and Conditions governing the use of Zentro Nex website and digital services.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B1F3A">
+
+    <style>
+        :root {
+            --primary: #0B1F3A;
+            --secondary: #1769FF;
+            --accent: #FFC857;
+            --background: #F3F6FB;
+            --white: #FFFFFF;
+            --text: #263449;
+            --muted: #64748B;
+            --border: #E2E8F0;
+            --shadow: 0 10px 35px rgba(11, 31, 58, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        select {
+            font-family: inherit;
+        }
+
+        /* HEADER */
+
+        .header {
+            background: var(--primary);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            color: var(--white);
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .home-btn {
+            background: var(--secondary);
+            color: white;
+            padding: 10px 18px;
+            border-radius: 7px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            background: #0054DB;
+            transform: translateY(-2px);
+        }
+
+        .language-select {
+            padding: 9px 10px;
+            border: 1px solid #ffffff40;
+            border-radius: 7px;
+            background: #142E50;
+            color: white;
+            cursor: pointer;
+            outline: none;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: linear-gradient(135deg, #0B1F3A, #1769FF);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 45px);
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #E2EAF8;
+            font-size: 16px;
+        }
+
+        .hero-line {
+            width: 75px;
+            height: 4px;
+            background: var(--accent);
+            margin: 20px auto 0;
+            border-radius: 5px;
+        }
+
+        /* MAIN */
+
+        .container {
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .policy-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .updated {
+            background: #EDF4FF;
+            border-left: 4px solid var(--secondary);
+            padding: 15px 18px;
+            border-radius: 7px;
+            margin-bottom: 30px;
+            color: var(--primary);
+            font-size: 14px;
+        }
+
+        .notice {
+            background: #FFF8E8;
+            border: 1px solid #F3D99A;
+            border-radius: 9px;
+            padding: 16px;
+            margin-bottom: 28px;
+            color: #654B12;
+            font-size: 14px;
+        }
+
+        .policy-section {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .policy-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .policy-section h2 {
+            color: var(--primary);
+            font-size: 21px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .policy-section h2::before {
+            content: "";
+            width: 5px;
+            height: 23px;
+            background: var(--secondary);
+            border-radius: 5px;
+            flex-shrink: 0;
+        }
+
+        .policy-section p {
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        .policy-section ul {
+            padding-left: 25px;
+            margin: 12px 0;
+        }
+
+        .policy-section li {
+            margin-bottom: 8px;
+        }
+
+        .policy-section a {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .policy-section a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-box {
+            background: #F0F6FF;
+            border: 1px solid #D7E6FF;
+            border-radius: 10px;
+            padding: 22px;
+            margin-top: 15px;
+        }
+
+        .contact-box p {
+            margin-bottom: 7px;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            background: var(--primary);
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo span {
+            color: var(--accent);
+        }
+
+        .footer p {
+            color: #C8D4E5;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 18px 0;
+        }
+
+        .footer-links a {
+            color: white;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .copyright {
+            border-top: 1px solid #ffffff25;
+            padding-top: 18px;
+            margin-top: 20px;
+        }
+
+        /* BACK TO TOP */
+
+        .back-top {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: var(--secondary);
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            display: none;
+            box-shadow: var(--shadow);
+            z-index: 999;
+        }
+
+        .back-top.show {
+            display: block;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 13px 15px;
+                flex-wrap: wrap;
+            }
+
+            .logo {
+                font-size: 21px;
+            }
+
+            .nav-actions {
+                gap: 7px;
+            }
+
+            .home-btn {
+                padding: 8px 12px;
+                font-size: 13px;
+            }
+
+            .language-select {
+                padding: 8px 5px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 45px 15px;
+            }
+
+            .container {
+                margin: 25px auto;
+                padding: 0 12px;
+            }
+
+            .policy-card {
+                padding: 22px 17px;
+            }
+
+            .policy-section h2 {
+                font-size: 18px;
+            }
+
+            .policy-section p,
+            .policy-section li {
+                font-size: 14px;
+            }
+
+            .footer-links {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ZENTRO <span>NEX</span>
+            </a>
+
+            <div class="nav-actions">
+
+                <select id="languageSelect"
+                    class="language-select"
+                    aria-label="Select language">
+
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="or">ଓଡ଼ିଆ</option>
+
+                </select>
+
+                <a href="index.html" class="home-btn"
+                    data-en="Home"
+                    data-hi="होम"
+                    data-or="ହୋମ">
+                    Home
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h1
+            data-en="Terms & Conditions"
+            data-hi="नियम और शर्तें"
+            data-or="ନିୟମ ଏବଂ ସର୍ତ୍ତାବଳୀ">
+
+            Terms & Conditions
+
+        </h1>
+
+        <p
+            data-en="Please read these terms carefully before using Zentro Nex website or services."
+            data-hi="Zentro Nex की वेबसाइट या सेवाओं का उपयोग करने से पहले इन शर्तों को ध्यान से पढ़ें।"
+            data-or="Zentro Nex ୱେବସାଇଟ୍ କିମ୍ବା ସେବା ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଏହି ସର୍ତ୍ତାବଳୀ ପଢ଼ନ୍ତୁ।">
+
+            Please read these terms carefully before using Zentro Nex website or services.
+
+        </p>
+
+        <div class="hero-line"></div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <div class="policy-card">
+
+            <div class="updated">
+
+                <strong
+                    data-en="Effective Date:"
+                    data-hi="प्रभावी तिथि:"
+                    data-or="କାର୍ଯ୍ୟକାରୀ ତାରିଖ:">
+
+                    Effective Date:
+
+                </strong>
+
+                15 December 2026
+
+            </div>
+
+            <div class="notice">
+
+                <strong
+                    data-en="Important:"
+                    data-hi="महत्वपूर्ण:"
+                    data-or="ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ:">
+
+                    Important:
+
+                </strong>
+
+                <span
+                    data-en="These terms should be reviewed before placing an order or purchasing a service."
+                    data-hi="कोई ऑर्डर देने या सेवा खरीदने से पहले इन शर्तों को पढ़ें।"
+                    data-or="କୌଣସି ଅର୍ଡର କିମ୍ବା ସେବା କିଣିବା ପୂର୍ବରୁ ଏହି ସର୍ତ୍ତାବଳୀ ପଢ଼ନ୍ତୁ।">
+
+                    These terms should be reviewed before placing an order or purchasing a service.
+
+                </span>
+
+            </div>
+
+
+            <!-- 1 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="1. About Zentro Nex"
+                    data-hi="1. Zentro Nex के बारे में"
+                    data-or="1. Zentro Nex ବିଷୟରେ">
+
+                    1. About Zentro Nex
+
+                </h2>
+
+                <p
+                    data-en="Zentro Nex provides digital and technology-related services, which may include website development, graphic design, software and application development, digital business support and other services described on our website."
+                    data-hi="Zentro Nex डिजिटल और तकनीकी सेवाएँ प्रदान करता है। इनमें वेबसाइट डेवलपमेंट, ग्राफिक डिजाइन, सॉफ्टवेयर और ऐप डेवलपमेंट, डिजिटल बिजनेस सपोर्ट तथा वेबसाइट पर बताई गई अन्य सेवाएँ शामिल हो सकती हैं।"
+                    data-or="Zentro Nex ଡିଜିଟାଲ୍ ଏବଂ ପ୍ରଯୁକ୍ତି ସମ୍ବନ୍ଧୀୟ ସେବା ପ୍ରଦାନ କରେ। ଏଥିରେ ୱେବସାଇଟ୍ ଡେଭଲପମେଣ୍ଟ, ଗ୍ରାଫିକ୍ ଡିଜାଇନ୍, ସଫ୍ଟୱେର୍ ଏବଂ ଆପ୍ ଡେଭଲପମେଣ୍ଟ ଓ ଡିଜିଟାଲ୍ ବ୍ୟବସାୟ ସହାୟତା ଅନ୍ତର୍ଭୁକ୍ତ ହୋଇପାରେ।">
+
+                    Zentro Nex provides digital and technology-related services, which may include website development, graphic design, software and application development, digital business support and other services described on our website.
+
+                </p>
+
+            </section>
+
+
+            <!-- 2 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="2. Acceptance of Terms"
+                    data-hi="2. शर्तों की स्वीकृति"
+                    data-or="2. ସର୍ତ୍ତାବଳୀ ଗ୍ରହଣ">
+
+                    2. Acceptance of Terms
+
+                </h2>
+
+                <p
+                    data-en="By accessing or using our website, submitting an enquiry or purchasing a service, you agree to these Terms & Conditions and applicable policies. If you do not agree, please do not use the relevant service."
+                    data-hi="हमारी वेबसाइट देखने, पूछताछ भेजने या सेवा खरीदने पर आप इन नियमों और लागू नीतियों से सहमत होते हैं। यदि आप सहमत नहीं हैं, तो संबंधित सेवा का उपयोग न करें।"
+                    data-or="ଆମ ୱେବସାଇଟ୍ ବ୍ୟବହାର, ପ୍ରଶ୍ନ ପଠାଇବା କିମ୍ବା ସେବା କିଣିବା ଦ୍ୱାରା ଆପଣ ଏହି ସର୍ତ୍ତାବଳୀ ଏବଂ ପ୍ରଯୁଜ୍ୟ ନୀତି ସହିତ ସମ୍ମତ ହୁଅନ୍ତି।">
+
+                    By accessing or using our website, submitting an enquiry or purchasing a service, you agree to these Terms & Conditions and applicable policies. If you do not agree, please do not use the relevant service.
+
+                </p>
+
+            </section>
+
+
+            <!-- 3 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="3. Eligibility"
+                    data-hi="3. पात्रता"
+                    data-or="3. ଯୋଗ୍ୟତା">
+
+                    3. Eligibility
+
+                </h2>
+
+                <p
+                    data-en="You must have the legal capacity required under applicable law to enter into an agreement for a service. If you are acting on behalf of a business or another person, you confirm that you are authorized to do so."
+                    data-hi="किसी सेवा के लिए समझौता करने हेतु आपके पास लागू कानून के अनुसार आवश्यक कानूनी क्षमता होनी चाहिए। यदि आप किसी व्यवसाय या अन्य व्यक्ति की ओर से कार्य कर रहे हैं, तो आपके पास ऐसा करने का अधिकार होना चाहिए।"
+                    data-or="କୌଣସି ସେବା ପାଇଁ ଚୁକ୍ତି କରିବାକୁ ପ୍ରଯୁଜ୍ୟ ଆଇନ ଅନୁଯାୟୀ ଆପଣଙ୍କର ଆବଶ୍ୟକ ଆଇନଗତ କ୍ଷମତା ଥିବା ଉଚିତ।">
+
+                    You must have the legal capacity required under applicable law to enter into an agreement for a service. If you are acting on behalf of a business or another person, you confirm that you are authorized to do so.
+
+                </p>
+
+            </section>
+
+
+            <!-- 4 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="4. Services and Orders"
+                    data-hi="4. सेवाएँ और ऑर्डर"
+                    data-or="4. ସେବା ଏବଂ ଅର୍ଡର">
+
+                    4. Services and Orders
+
+                </h2>
+
+                <ul>
+
+                    <li
+                        data-en="Customers may contact us to discuss their project requirements."
+                        data-hi="ग्राहक अपनी प्रोजेक्ट आवश्यकताओं पर चर्चा करने के लिए हमसे संपर्क कर सकते हैं।"
+                        data-or="ଗ୍ରାହକମାନେ ନିଜ ପ୍ରକଳ୍ପର ଆବଶ୍ୟକତା ଆଲୋଚନା ପାଇଁ ଆମ ସହିତ ଯୋଗାଯୋଗ କରିପାରିବେ।">
+
+                        Customers may contact us to discuss their project requirements.
+
+                    </li>
+
+                    <li
+                        data-en="A service order should clearly identify the scope, deliverables, price and estimated timeline."
+                        data-hi="सेवा ऑर्डर में काम का दायरा, डिलीवरी, कीमत और अनुमानित समय स्पष्ट होना चाहिए।"
+                        data-or="ସେବା ଅର୍ଡରରେ କାମର ପରିସର, ଡେଲିଭରି, ମୂଲ୍ୟ ଏବଂ ଆନୁମାନିକ ସମୟ ସ୍ପଷ୍ଟ ହେବା ଉଚିତ।">
+
+                        A service order should clearly identify the scope, deliverables, price and estimated timeline.
+
+                    </li>
+
+                    <li
+                        data-en="Work begins after the required details, approvals and agreed payment arrangements are completed."
+                        data-hi="आवश्यक जानकारी, मंजूरी और तय भुगतान व्यवस्था पूरी होने के बाद काम शुरू होगा।"
+                        data-or="ଆବଶ୍ୟକ ବିବରଣୀ, ଅନୁମୋଦନ ଏବଂ ସମ୍ମତ ପେମେଣ୍ଟ୍ ବ୍ୟବସ୍ଥା ପରେ କାମ ଆରମ୍ଭ ହେବ।">
+
+                        Work begins after the required details, approvals and agreed payment arrangements are completed.
+
+                    </li>
+
+                    <li
+                        data-en="An enquiry or quotation request does not automatically create a confirmed order."
+                        data-hi="सिर्फ पूछताछ या कोटेशन माँगने से ऑर्डर अपने आप कन्फर्म नहीं होता।"
+                        data-or="କେବଳ ପ୍ରଶ୍ନ କିମ୍ବା କୋଟେସନ୍ ଅନୁରୋଧ କରିବା ଦ୍ୱାରା ଅର୍ଡର ନିଶ୍ଚିତ ହୁଏ ନାହିଁ।">
+
+                        An enquiry or quotation request does not automatically create a confirmed order.
+
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- 5 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="5. Pricing and Payments"
+                    data-hi="5. कीमत और भुगतान"
+                    data-or="5. ମୂଲ୍ୟ ଏବଂ ପେମେଣ୍ଟ୍">
+
+                    5. Pricing and Payments
+
+                </h2>
+
+                <ul>
+
+                    <li
+                        data-en="Prices and service packages will be communicated before order confirmation."
+                        data-hi="ऑर्डर कन्फर्म होने से पहले कीमत और सेवा पैकेज की जानकारी दी जाएगी।"
+                        data-or="ଅର୍ଡର ନିଶ୍ଚିତ ହେବା ପୂର୍ବରୁ ମୂଲ୍ୟ ଏବଂ ସେବା ପ୍ୟାକେଜ୍ ଜଣାଇ ଦିଆଯିବ।">
+
+                        Prices and service packages will be communicated before order confirmation.
+
+                    </li>
+
+                    <li
+                        data-en="Advance payments, milestones and final payments will be agreed with the customer."
+                        data-hi="एडवांस, काम के चरणों के भुगतान और अंतिम भुगतान पर ग्राहक के साथ सहमति होगी।"
+                        data-or="ଅଗ୍ରିମ ପେମେଣ୍ଟ୍, କାର୍ଯ୍ୟର ବିଭିନ୍ନ ପର୍ଯ୍ୟାୟର ପେମେଣ୍ଟ୍ ଏବଂ ଅନ୍ତିମ ପେମେଣ୍ଟ୍ ଗ୍ରାହକଙ୍କ ସହିତ ସମ୍ମତି ଅନୁଯାୟୀ ହେବ।">
+
+                        Advance payments, milestones and final payments will be agreed with the customer.
+
+                    </li>
+
+                    <li
+                        data-en="Domain, hosting, premium software, paid licenses, subscriptions and third-party charges may be additional unless expressly included in the quotation."
+                        data-hi="डोमेन, होस्टिंग, प्रीमियम सॉफ्टवेयर, लाइसेंस, सब्सक्रिप्शन और थर्ड-पार्टी शुल्क अलग हो सकते हैं, जब तक कि कोटेशन में शामिल न हों।"
+                        data-or="ଡୋମେନ୍, ହୋଷ୍ଟିଂ, ପ୍ରିମିୟମ୍ ସଫ୍ଟୱେର୍, ଲାଇସେନ୍ସ ଏବଂ ତୃତୀୟ ପକ୍ଷ ଶୁଳ୍କ ଅଲଗା ହୋଇପାରେ, ଯଦି କୋଟେସନରେ ଅନ୍ତର୍ଭୁକ୍ତ ନଥାଏ।">
+
+                        Domain, hosting, premium software, paid licenses, subscriptions and third-party charges may be additional unless expressly included in the quotation.
+
+                    </li>
+
+                    <li
+                        data-en="Applicable taxes, if any, will be communicated and charged as required by law."
+                        data-hi="लागू होने वाले करों की जानकारी कानून के अनुसार दी जाएगी और शुल्क लिया जाएगा।"
+                        data-or="ପ୍ରଯୁଜ୍ୟ ଟିକସ ଥିଲେ ଆଇନ ଅନୁଯାୟୀ ଜଣାଇ ଆଦାୟ କରାଯିବ।">
+
+                        Applicable taxes, if any, will be communicated and charged as required by law.
+
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- 6 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="6. Customer Responsibilities"
+                    data-hi="6. ग्राहक की जिम्मेदारियाँ"
+                    data-or="6. ଗ୍ରାହକଙ୍କ ଦାୟିତ୍ୱ">
+
+                    6. Customer Responsibilities
+
+                </h2>
+
+                <p
+                    data-en="Customers agree to:"
+                    data-hi="ग्राहक निम्नलिखित के लिए सहमत होते हैं:"
+                    data-or="ଗ୍ରାହକମାନେ ନିମ୍ନଲିଖିତ କାର୍ଯ୍ୟ ପାଇଁ ସମ୍ମତ ହୁଅନ୍ତି:">
+
+                    Customers agree to:
+
+                </p>
+
+                <ul>
+
+                    <li
+                        data-en="Provide accurate project information and necessary content."
+                        data-hi="सही प्रोजेक्ट जानकारी और आवश्यक सामग्री प्रदान करना।"
+                        data-or="ସଠିକ୍ ପ୍ରକଳ୍ପ ବିବରଣୀ ଏବଂ ଆବଶ୍ୟକ ବିଷୟବସ୍ତୁ ପ୍ରଦାନ କରିବା।">
+
+                        Provide accurate project information and necessary content.
+
+                    </li>
+
+                    <li
+                        data-en="Ensure they have permission to use supplied images, text, logos and other materials."
+                        data-hi="यह सुनिश्चित करना कि दी गई तस्वीरों, टेक्स्ट, लोगो और अन्य सामग्री के उपयोग की अनुमति उनके पास है।"
+                        data-or="ଦିଆଯାଇଥିବା ଫଟୋ, ଲେଖା, ଲୋଗୋ ଏବଂ ଅନ୍ୟାନ୍ୟ ସାମଗ୍ରୀ ବ୍ୟବହାର କରିବାର ଅନୁମତି ଥିବା ନିଶ୍ଚିତ କରିବା।">
+
+                        Ensure they have permission to use supplied images, text, logos and other materials.
+
+                    </li>
+
+                    <li
+                        data-en="Review drafts and provide feedback or approvals within a reasonable time."
+                        data-hi="ड्राफ्ट की जाँच करना और उचित समय में प्रतिक्रिया या मंजूरी देना।"
+                        data-or="ଡ୍ରାଫ୍ଟ ଯାଞ୍ଚ କରି ଉପଯୁକ୍ତ ସମୟରେ ମତାମତ କିମ୍ବା ଅନୁମୋଦନ ଦେବା।">
+
+                        Review drafts and provide feedback or approvals within a reasonable time.
+
+                    </li>
+
+                    <li
+                        data-en="Make payments according to the agreed payment schedule."
+                        data-hi="तय भुगतान समय-सारणी के अनुसार भुगतान करना।"
+                        data-or="ସମ୍ମତ ପେମେଣ୍ଟ୍ ସମୟସୂଚୀ ଅନୁଯାୟୀ ପେମେଣ୍ଟ୍ କରିବା।">
+
+                        Make payments according to the agreed payment schedule.
+
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- 7 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="7. Project Changes and Additional Work"
+                    data-hi="7. प्रोजेक्ट में बदलाव और अतिरिक्त काम"
+                    data-or="7. ପ୍ରକଳ୍ପ ପରିବର୍ତ୍ତନ ଏବଂ ଅତିରିକ୍ତ କାମ">
+
+                    7. Project Changes and Additional Work
+
+                </h2>
+
+                <p
+                    data-en="Requests outside the agreed project scope may require additional charges and time. Any significant change in scope, features or deliverables should be discussed and approved before the additional work begins."
+                    data-hi="तय प्रोजेक्ट के दायरे से बाहर के अनुरोधों के लिए अतिरिक्त शुल्क और समय लग सकता है। अतिरिक्त काम शुरू होने से पहले बदलाव, फीचर या डिलीवरी पर चर्चा और मंजूरी आवश्यक होगी।"
+                    data-or="ସମ୍ମତ ପ୍ରକଳ୍ପ ପରିସର ବାହାରର ଅନୁରୋଧ ପାଇଁ ଅତିରିକ୍ତ ଖର୍ଚ୍ଚ ଏବଂ ସମୟ ଲାଗିପାରେ। ଅତିରିକ୍ତ କାମ ଆରମ୍ଭ ପୂର୍ବରୁ ଅନୁମୋଦନ ନିଆଯିବା ଉଚିତ।">
+
+                    Requests outside the agreed project scope may require additional charges and time. Any significant change in scope, features or deliverables should be discussed and approved before the additional work begins.
+
+                </p>
+
+            </section>
+
+
+            <!-- 8 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="8. Delivery and Completion"
+                    data-hi="8. डिलीवरी और काम पूरा होना"
+                    data-or="8. ଡେଲିଭରି ଏବଂ କାର୍ଯ୍ୟ ସମାପ୍ତି">
+
+                    8. Delivery and Completion
+
+                </h2>
+
+                <p
+                    data-en="Estimated delivery dates will be communicated for each project. Timelines may change due to delayed customer feedback, missing materials, approved scope changes, technical issues or circumstances outside our reasonable control. Final delivery arrangements will be agreed for the relevant service."
+                    data-hi="हर प्रोजेक्ट के लिए अनुमानित डिलीवरी तारीख बताई जाएगी। ग्राहक की देरी, सामग्री की कमी, स्वीकृत बदलाव, तकनीकी समस्या या हमारे उचित नियंत्रण से बाहर की परिस्थितियों के कारण समय बदल सकता है। अंतिम डिलीवरी व्यवस्था संबंधित सेवा के अनुसार तय होगी।"
+                    data-or="ପ୍ରତ୍ୟେକ ପ୍ରକଳ୍ପ ପାଇଁ ଆନୁମାନିକ ଡେଲିଭରି ତାରିଖ ଜଣାଇ ଦିଆଯିବ। ଗ୍ରାହକଙ୍କ ବିଳମ୍ବ, ସାମଗ୍ରୀ ଅଭାବ କିମ୍ବା ବୈଷୟିକ ସମସ୍ୟା ଯୋଗୁଁ ସମୟ ବଦଳିପାରେ।">
+
+                    Estimated delivery dates will be communicated for each project. Timelines may change due to delayed customer feedback, missing materials, approved scope changes, technical issues or circumstances outside our reasonable control. Final delivery arrangements will be agreed for the relevant service.
+
+                </p>
+
+            </section>
+
+
+            <!-- 9 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="9. Intellectual Property"
+                    data-hi="9. बौद्धिक संपदा अधिकार"
+                    data-or="9. ବୌଦ୍ଧିକ ସମ୍ପତ୍ତି ଅଧିକାର">
+
+                    9. Intellectual Property
+
+                </h2>
+
+                <p
+                    data-en="Ownership and usage rights for project deliverables will depend on the written agreement, quotation or license applicable to the project. Third-party assets, fonts, software, templates and licensed materials remain subject to their respective license terms. Customers are responsible for having rights to materials they provide."
+                    data-hi="प्रोजेक्ट की अंतिम सामग्री के स्वामित्व और उपयोग अधिकार लिखित समझौते, कोटेशन या लागू लाइसेंस पर निर्भर करेंगे। थर्ड-पार्टी सामग्री, फॉन्ट, सॉफ्टवेयर और टेम्पलेट अपने लाइसेंस नियमों के अधीन रहेंगे। ग्राहक द्वारा दी गई सामग्री के अधिकार सुनिश्चित करना ग्राहक की जिम्मेदारी है।"
+                    data-or="ପ୍ରକଳ୍ପର ଫଳାଫଳର ମାଲିକାନା ଏବଂ ବ୍ୟବହାର ଅଧିକାର ଲିଖିତ ଚୁକ୍ତି କିମ୍ବା ଲାଇସେନ୍ସ ଉପରେ ନିର୍ଭର କରିବ। ତୃତୀୟ ପକ୍ଷ ସାମଗ୍ରୀ ନିଜସ୍ୱ ଲାଇସେନ୍ସ ନିୟମ ଅନୁଯାୟୀ ରହିବ।">
+
+                    Ownership and usage rights for project deliverables will depend on the written agreement, quotation or license applicable to the project. Third-party assets, fonts, software, templates and licensed materials remain subject to their respective license terms. Customers are responsible for having rights to materials they provide.
+
+                </p>
+
+            </section>
+
+
+            <!-- 10 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="10. Acceptable Website Use"
+                    data-hi="10. वेबसाइट का उचित उपयोग"
+                    data-or="10. ୱେବସାଇଟର ଉପଯୁକ୍ତ ବ୍ୟବହାର">
+
+                    10. Acceptable Website Use
+
+                </h2>
+
+                <p
+                    data-en="You must not use our website or services for unlawful activities, fraud, harmful activity, unauthorized access, distributing malicious software, violating intellectual property rights or interfering with website operations."
+                    data-hi="आप हमारी वेबसाइट या सेवाओं का उपयोग गैरकानूनी गतिविधियों, धोखाधड़ी, नुकसान पहुँचाने, अनधिकृत पहुँच, हानिकारक सॉफ्टवेयर फैलाने, बौद्धिक संपदा अधिकारों के उल्लंघन या वेबसाइट संचालन में बाधा डालने के लिए नहीं कर सकते।"
+                    data-or="ଆପଣ ଆମ ୱେବସାଇଟ୍ କିମ୍ବା ସେବାକୁ ବେଆଇନ କାର୍ଯ୍ୟ, ଠକେଇ, କ୍ଷତିକାରକ କାର୍ଯ୍ୟ, ଅନଧିକୃତ ପ୍ରବେଶ କିମ୍ବା ୱେବସାଇଟ୍ କାର୍ଯ୍ୟରେ ବାଧା ସୃଷ୍ଟି କରିବା ପାଇଁ ବ୍ୟବହାର କରିପାରିବେ ନାହିଁ।">
+
+                    You must not use our website or services for unlawful activities, fraud, harmful activity, unauthorized access, distributing malicious software, violating intellectual property rights or interfering with website operations.
+
+                </p>
+
+            </section>
+
+
+            <!-- 11 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="11. Third-Party Services"
+                    data-hi="11. थर्ड-पार्टी सेवाएँ"
+                    data-or="11. ତୃତୀୟ ପକ୍ଷ ସେବା">
+
+                    11. Third-Party Services
+
+                </h2>
+
+                <p
+                    data-en="Some projects may depend on external platforms, hosting providers, domain registrars, payment processors, APIs or other third-party services. Their availability, fees, terms and performance may be controlled by those providers. We are not responsible for failures caused solely by external providers, subject to applicable law and any commitments expressly agreed with the customer."
+                    data-hi="कुछ प्रोजेक्ट बाहरी प्लेटफॉर्म, होस्टिंग, डोमेन रजिस्ट्रार, पेमेंट प्रोसेसर, API या अन्य थर्ड-पार्टी सेवाओं पर निर्भर हो सकते हैं। उनकी उपलब्धता, शुल्क और प्रदर्शन उन प्रदाताओं द्वारा नियंत्रित होते हैं। लागू कानून और ग्राहक से किए गए स्पष्ट वादों के अधीन, केवल बाहरी प्रदाताओं के कारण हुई विफलताओं के लिए हम जिम्मेदार नहीं होंगे।"
+                    data-or="କିଛି ପ୍ରକଳ୍ପ ବାହ୍ୟ ପ୍ଲାଟଫର୍ମ, ହୋଷ୍ଟିଂ, ଡୋମେନ୍, ପେମେଣ୍ଟ୍ ପ୍ରୋସେସର୍ କିମ୍ବା ଅନ୍ୟାନ୍ୟ ତୃତୀୟ ପକ୍ଷ ସେବା ଉପରେ ନିର୍ଭର କରିପାରେ। ସେମାନଙ୍କ ଉପଲବ୍ଧତା ଏବଂ ଶୁଳ୍କ ସେହି ପ୍ରଦାନକାରୀଙ୍କ ନିୟନ୍ତ୍ରଣରେ ରହିଥାଏ।">
+
+                    Some projects may depend on external platforms, hosting providers, domain registrars, payment processors, APIs or other third-party services. Their availability, fees, terms and performance may be controlled by those providers. We are not responsible for failures caused solely by external providers, subject to applicable law and any commitments expressly agreed with the customer.
+
+                </p>
+
+            </section>
+
+
+            <!-- 12 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="12. Privacy and Confidentiality"
+                    data-hi="12. गोपनीयता और निजता"
+                    data-or="12. ଗୋପନୀୟତା ଏବଂ ନିଜସ୍ୱ ତଥ୍ୟ">
+
+                    12. Privacy and Confidentiality
+
+                </h2>
+
+                <p
+                    data-en="Personal information submitted to us is handled according to our Privacy Policy. Both parties should take reasonable care to protect confidential project information shared during a business engagement."
+                    data-hi="हमें दी गई व्यक्तिगत जानकारी हमारी Privacy Policy के अनुसार संभाली जाएगी। व्यावसायिक काम के दौरान साझा की गई गोपनीय प्रोजेक्ट जानकारी की सुरक्षा के लिए दोनों पक्ष उचित सावधानी बरतेंगे।"
+                    data-or="ଆମକୁ ଦିଆଯାଇଥିବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଆମର ଗୋପନୀୟତା ନୀତି ଅନୁଯାୟୀ ବ୍ୟବହାର ହେବ। ବ୍ୟବସାୟିକ କାର୍ଯ୍ୟ ସମୟରେ ଅଂଶୀଦାର ହୋଇଥିବା ଗୋପନୀୟ ପ୍ରକଳ୍ପ ତଥ୍ୟର ସୁରକ୍ଷା ଉଭୟ ପକ୍ଷଙ୍କ ଦାୟିତ୍ୱ।">
+
+                    Personal information submitted to us is handled according to our Privacy Policy. Both parties should take reasonable care to protect confidential project information shared during a business engagement.
+
+                </p>
+
+                <p>
+                    <a href="privacy-policy.html">
+                        Read our Privacy Policy
+                    </a>
+                </p>
+
+            </section>
+
+
+            <!-- 13 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="13. Cancellation and Refunds"
+                    data-hi="13. कैंसलेशन और रिफंड"
+                    data-or="13. ବାତିଲ ଏବଂ ରିଫଣ୍ଡ">
+
+                    13. Cancellation and Refunds
+
+                </h2>
+
+                <p
+                    data-en="Cancellation requests and refund eligibility will be handled according to the applicable Cancellation Policy and Refund Policy, along with the agreed project terms and applicable law."
+                    data-hi="कैंसलेशन और रिफंड के अनुरोध लागू Cancellation Policy और Refund Policy, प्रोजेक्ट की सहमत शर्तों तथा लागू कानून के अनुसार संभाले जाएँगे।"
+                    data-or="ବାତିଲ ଏବଂ ରିଫଣ୍ଡ ଅନୁରୋଧ ପ୍ରଯୁଜ୍ୟ Cancellation Policy ଏବଂ Refund Policy ଓ ଆଇନ ଅନୁଯାୟୀ ବିଚାର କରାଯିବ।">
+
+                    Cancellation requests and refund eligibility will be handled according to the applicable Cancellation Policy and Refund Policy, along with the agreed project terms and applicable law.
+
+                </p>
+
+                <p>
+                    <a href="refund-policy.html">Refund Policy</a>
+                    |
+                    <a href="cancellation-policy.html">Cancellation Policy</a>
+                </p>
+
+            </section>
+
+
+            <!-- 14 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="14. Limitation of Liability"
+                    data-hi="14. दायित्व की सीमा"
+                    data-or="14. ଦାୟିତ୍ୱର ସୀମା">
+
+                    14. Limitation of Liability
+
+                </h2>
+
+                <p
+                    data-en="To the extent permitted by applicable law, Zentro Nex will not be liable for indirect or consequential losses arising from the use of our website or services. Nothing in these terms excludes or limits liability that cannot legally be excluded or limited, including applicable consumer rights."
+                    data-hi="लागू कानून द्वारा अनुमति की सीमा तक, हमारी वेबसाइट या सेवाओं के उपयोग से होने वाले अप्रत्यक्ष या परिणामी नुकसान के लिए Zentro Nex जिम्मेदार नहीं होगा। इन शर्तों से ऐसे किसी दायित्व या उपभोक्ता अधिकार को समाप्त या सीमित नहीं किया जाता जिसे कानून के अनुसार सीमित नहीं किया जा सकता।"
+                    data-or="ପ୍ରଯୁଜ୍ୟ ଆଇନ ଅନୁମତି ଦେଉଥିବା ସୀମା ପର୍ଯ୍ୟନ୍ତ, ଆମ ୱେବସାଇଟ୍ କିମ୍ବା ସେବା ବ୍ୟବହାରରୁ ହେଉଥିବା ପରୋକ୍ଷ କ୍ଷତି ପାଇଁ Zentro Nex ଦାୟୀ ହେବ ନାହିଁ। ଆଇନ ଅନୁଯାୟୀ ବାଦ ଦିଆଯାଇପାରିବ ନଥିବା ଦାୟିତ୍ୱ କିମ୍ବା ଗ୍ରାହକ ଅଧିକାର ଏଥିରେ ସୀମିତ ହେବ ନାହିଁ।">
+
+                    To the extent permitted by applicable law, Zentro Nex will not be liable for indirect or consequential losses arising from the use of our website or services. Nothing in these terms excludes or limits liability that cannot legally be excluded or limited, including applicable consumer rights.
+
+                </p>
+
+            </section>
+
+
+            <!-- 15 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="15. Service Availability"
+                    data-hi="15. सेवा की उपलब्धता"
+                    data-or="15. ସେବାର ଉପଲବ୍ଧତା">
+
+                    15. Service Availability
+
+                </h2>
+
+                <p
+                    data-en="We aim to keep our website and services available and functional. However, temporary interruptions may occur due to maintenance, technical issues, network problems or circumstances outside our reasonable control."
+                    data-hi="हम वेबसाइट और सेवाओं को उपलब्ध और कार्यशील रखने का प्रयास करते हैं। लेकिन रखरखाव, तकनीकी समस्याओं, नेटवर्क या हमारे नियंत्रण से बाहर की परिस्थितियों के कारण अस्थायी रुकावट हो सकती है।"
+                    data-or="ଆମେ ୱେବସାଇଟ୍ ଏବଂ ସେବାକୁ ଉପଲବ୍ଧ ଏବଂ କାର୍ଯ୍ୟକ୍ଷମ ରଖିବାକୁ ଚେଷ୍ଟା କରୁଛୁ। କିନ୍ତୁ ରକ୍ଷଣାବେକ୍ଷଣ କିମ୍ବା ବୈଷୟିକ ସମସ୍ୟା ଯୋଗୁଁ ଅସ୍ଥାୟୀ ବାଧା ହୋଇପାରେ।">
+
+                    We aim to keep our website and services available and functional. However, temporary interruptions may occur due to maintenance, technical issues, network problems or circumstances outside our reasonable control.
+
+                </p>
+
+            </section>
+
+
+            <!-- 16 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="16. Changes to These Terms"
+                    data-hi="16. इन शर्तों में बदलाव"
+                    data-or="16. ଏହି ସର୍ତ୍ତାବଳୀରେ ପରିବର୍ତ୍ତନ">
+
+                    16. Changes to These Terms
+
+                </h2>
+
+                <p
+                    data-en="We may revise these Terms & Conditions when our services, business practices or legal requirements change. The updated version will be published on this page with a revised effective date. Changes to an existing project agreement will be handled according to that agreement and applicable law."
+                    data-hi="हमारी सेवाओं, व्यावसायिक प्रक्रियाओं या कानूनी आवश्यकताओं में बदलाव होने पर हम इन शर्तों को संशोधित कर सकते हैं। नया संस्करण संशोधित प्रभावी तिथि के साथ इसी पेज पर प्रकाशित होगा। मौजूदा प्रोजेक्ट समझौते में बदलाव उस समझौते और लागू कानून के अनुसार होंगे।"
+                    data-or="ଆମ ସେବା, ବ୍ୟବସାୟିକ ପ୍ରକ୍ରିୟା କିମ୍ବା ଆଇନଗତ ଆବଶ୍ୟକତା ବଦଳିଲେ ଆମେ ଏହି ସର୍ତ୍ତାବଳୀ ସଂଶୋଧନ କରିପାରୁ। ନୂତନ ସଂସ୍କରଣ ଏହି ପୃଷ୍ଠାରେ ପ୍ରକାଶିତ ହେବ।">
+
+                    We may revise these Terms & Conditions when our services, business practices or legal requirements change. The updated version will be published on this page with a revised effective date. Changes to an existing project agreement will be handled according to that agreement and applicable law.
+
+                </p>
+
+            </section>
+
+
+            <!-- 17 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="17. Governing Law and Disputes"
+                    data-hi="17. लागू कानून और विवाद"
+                    data-or="17. ପ୍ରଯୁଜ୍ୟ ଆଇନ ଏବଂ ବିବାଦ">
+
+                    17. Governing Law and Disputes
+
+                </h2>
+
+                <p
+                    data-en="These terms are governed by the laws of India. Any dispute will be addressed through good-faith discussion where possible. If a dispute cannot be resolved, it may be referred to the competent courts having jurisdiction, subject to applicable law and consumer protection rights."
+                    data-hi="ये शर्तें भारत के कानूनों के अनुसार लागू होंगी। किसी विवाद को संभव होने पर आपसी बातचीत से सुलझाने का प्रयास किया जाएगा। समाधान न होने पर लागू कानून और उपभोक्ता अधिकारों के अधीन सक्षम न्यायालय में मामला ले जाया जा सकता है।"
+                    data-or="ଏହି ସର୍ତ୍ତାବଳୀ ଭାରତର ଆଇନ ଅନୁଯାୟୀ ପରିଚାଳିତ ହେବ। କୌଣସି ବିବାଦ ହେଲେ ପ୍ରଥମେ ଆଲୋଚନା ମାଧ୍ୟମରେ ସମାଧାନ ଚେଷ୍ଟା କରାଯିବ।">
+
+                    These terms are governed by the laws of India. Any dispute will be addressed through good-faith discussion where possible. If a dispute cannot be resolved, it may be referred to the competent courts having jurisdiction, subject to applicable law and consumer protection rights.
+
+                </p>
+
+            </section>
+
+
+            <!-- 18 -->
+
+            <section class="policy-section">
+
+                <h2
+                    data-en="18. Contact Information"
+                    data-hi="18. संपर्क जानकारी"
+                    data-or="18. ଯୋଗାଯୋଗ ସୂଚନା">
+
+                    18. Contact Information
+
+                </h2>
+
+                <p
+                    data-en="For questions about these Terms & Conditions, service enquiries or other concerns, please contact us:"
+                    data-hi="इन नियमों, सेवाओं या अन्य समस्याओं से संबंधित प्रश्नों के लिए हमसे संपर्क करें:"
+                    data-or="ଏହି ସର୍ତ୍ତାବଳୀ, ସେବା କିମ୍ବା ଅନ୍ୟାନ୍ୟ ପ୍ରଶ୍ନ ପାଇଁ ଆମ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ:">
+
+                    For questions about these Terms & Conditions, service enquiries or other concerns, please contact us:
+
+                </p>
+
+                <div class="contact-box">
+
+                    <p><strong>Zentro Nex</strong></p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <a href="mailto:nexzentro@gmail.com">
+                            nexzentro@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        Neuti, Mayurbhanj, Odisha – 757042, India
+                    </p>
+
+                    <p>
+                        <strong>Website:</strong>
+                        <a href="index.html">
+                            Zentro Nex Official Website
+                        </a>
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            ZENTRO <span>NEX</span>
+        </div>
+
+        <p>Your Trusted Service Partner</p>
+
+        <div class="footer-links">
+
+            <a href="index.html"
+                data-en="Home"
+                data-hi="होम"
+                data-or="ହୋମ">Home</a>
+
+            <a href="privacy-policy.html"
+                data-en="Privacy Policy"
+                data-hi="गोपनीयता नीति"
+                data-or="ଗୋପନୀୟତା ନୀତି">Privacy Policy</a>
+
+            <a href="terms-and-conditions.html"
+                data-en="Terms & Conditions"
+                data-hi="नियम और शर्तें"
+                data-or="ନିୟମ ଏବଂ ସର୍ତ୍ତାବଳୀ">Terms & Conditions</a>
+
+            <a href="refund-policy.html"
+                data-en="Refund Policy"
+                data-hi="रिफंड नीति"
+                data-or="ରିଫଣ୍ଡ ନୀତି">Refund Policy</a>
+
+            <a href="cancellation-policy.html"
+                data-en="Cancellation Policy"
+                data-hi="कैंसलेशन नीति"
+                data-or="ବାତିଲ ନୀତି">Cancellation Policy</a>
+
+            <a href="service-delivery-policy.html">Service Delivery</a>
+
+            <a href="cookie-policy.html">Cookie Policy</a>
+
+            <a href="disclaimer.html">Disclaimer</a>
+
+            <a href="acceptable-use-policy.html">Acceptable Use</a>
+
+            <a href="grievance-policy.html">Grievance Policy</a>
+
+            <a href="mailto:nexzentro@gmail.com">Contact</a>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+                © <span id="currentYear"></span> Zentro Nex.
+                All Rights Reserved.
+            </p>
+
+            <p>Powered by Zentro Nex</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button class="back-top"
+        id="backTop"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // CURRENT YEAR
+
+            document.getElementById("currentYear").textContent =
+                new Date().getFullYear();
+
+
+            // LANGUAGE SWITCHER
+
+            const languageSelect =
+                document.getElementById("languageSelect");
+
+            const supportedLanguages = ["en", "hi", "or"];
+
+            function changeLanguage(language) {
+
+                if (!supportedLanguages.includes(language)) {
+                    language = "en";
+                }
+
+                document.documentElement.lang = language;
+
+                document.querySelectorAll("[data-en]").forEach(function (element) {
+
+                    const translatedText =
+                        element.getAttribute("data-" + language);
+
+                    if (translatedText) {
+                        element.textContent = translatedText;
+                    }
+
+                });
+
+                localStorage.setItem(
+                    "zentroNexLanguage",
+                    language
+                );
+
+                languageSelect.value = language;
+
+            }
+
+
+            // RESTORE SAVED LANGUAGE
+
+            const savedLanguage =
+                localStorage.getItem("zentroNexLanguage");
+
+            const initialLanguage =
+                supportedLanguages.includes(savedLanguage)
+                    ? savedLanguage
+                    : "en";
+
+            changeLanguage(initialLanguage);
+
+
+            // LANGUAGE CHANGE
+
+            languageSelect.addEventListener("change", function () {
+
+                changeLanguage(this.value);
+
+            });
+
+
+            // BACK TO TOP
+
+            const backTop =
+                document.getElementById("backTop");
+
+            window.addEventListener("scroll", function () {
+
+                if (window.scrollY > 300) {
+                    backTop.classList.add("show");
+                } else {
+                    backTop.classList.remove("show");
+                }
+
+            });
+
+            backTop.addEventListener("click", function () {
+
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
